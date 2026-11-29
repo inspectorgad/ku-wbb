@@ -10957,6 +10957,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6648799": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "Iowa St.",
+    "seo": "iowa-st",
+    "score": 59,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Southern California",
+    "seo": "southern-california",
+    "score": 90,
+    "winner": true,
+    "rank": 4,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6648851": {
    "date": "2026-11-02",
    "season": "2026",
