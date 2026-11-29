@@ -7423,6 +7423,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646570": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "Illinois",
+    "seo": "illinois",
+    "score": 59,
+    "winner": false,
+    "rank": 20,
+    "inConference": false
+   },
+   "away": {
+    "name": "Saint Joseph's",
+    "seo": "saint-josephs",
+    "score": 73,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646575": {
    "date": "2026-11-02",
    "season": "2026",
@@ -33531,6 +33553,28 @@
     "seo": "southern-miss",
     "score": 65,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6679429": {
+   "date": "2026-11-29",
+   "season": "2026",
+   "home": {
+    "name": "North Dakota",
+    "seo": "north-dakota",
+    "score": 78,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "NIU",
+    "seo": "northern-ill",
+    "score": 71,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
