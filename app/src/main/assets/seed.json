@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-11-28T22:56:11Z",
+ "generatedAt": "2026-11-29T02:37:44Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -21389,7 +21389,7 @@
    "seo": "arizona-st",
    "confW": 0,
    "confL": 0,
-   "overallW": 7,
+   "overallW": 8,
    "overallL": 0,
    "nationalRank": null
   },
@@ -21495,16 +21495,6 @@
   },
   {
    "season": "2026-27",
-   "team": "Kansas St.",
-   "seo": "kansas-st",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 6,
-   "overallL": 2,
-   "nationalRank": null
-  },
-  {
-   "season": "2026-27",
    "team": "Utah",
    "seo": "utah",
    "confW": 0,
@@ -21521,6 +21511,16 @@
    "confL": 0,
    "overallW": 5,
    "overallL": 2,
+   "nationalRank": null
+  },
+  {
+   "season": "2026-27",
+   "team": "Kansas St.",
+   "seo": "kansas-st",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 6,
+   "overallL": 3,
    "nationalRank": null
   },
   {
@@ -24018,15 +24018,6 @@
     "rating": 1.0193
    },
    {
-    "team": "Kansas St.",
-    "key": "kansas st",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 16,
-    "pVsAverage": 0.4924,
-    "rating": 0.7501
-   },
-   {
     "team": "Utah",
     "key": "utah",
     "confW": 0,
@@ -24043,6 +24034,15 @@
     "remaining": 17,
     "pVsAverage": 0.2699,
     "rating": 0.3143
+   },
+   {
+    "team": "Kansas St.",
+    "key": "kansas st",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 16,
+    "pVsAverage": 0.4924,
+    "rating": 0.7501
    },
    {
     "team": "Cincinnati",
