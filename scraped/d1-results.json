@@ -25443,6 +25443,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650257": {
+   "date": "2026-12-01",
+   "season": "2026",
+   "home": {
+    "name": "Delaware St.",
+    "seo": "delaware-st",
+    "score": 95,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Washington Adventist",
+    "seo": "washington-adventist",
+    "score": 51,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650331": {
    "date": "2026-11-06",
    "season": "2026",
