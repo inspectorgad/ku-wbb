@@ -195,7 +195,8 @@
   "2026-11-27": true,
   "2026-11-28": true,
   "2026-11-29": true,
-  "2026-11-30": true
+  "2026-11-30": true,
+  "2026-12-01": true
  },
  "games": {
   "6515413": {
@@ -8864,6 +8865,28 @@
     "winner": false,
     "rank": null,
     "inConference": true
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6645536": {
+   "date": "2026-11-30",
+   "season": "2026",
+   "home": {
+    "name": "West Virginia",
+    "seo": "west-virginia",
+    "score": 82,
+    "winner": true,
+    "rank": 23,
+    "inConference": true
+   },
+   "away": {
+    "name": "Coppin St.",
+    "seo": "coppin-st",
+    "score": 30,
+    "winner": false,
+    "rank": null,
+    "inConference": false
    },
    "conferenceGame": false,
    "bracket": false
