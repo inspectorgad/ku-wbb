@@ -2,6 +2,7 @@
 Skip to main content
 Pause All Rotators
 University of Kansas Athletics
+Skip Ad
 Skip Scoreboard
 Scoreboard
 Coming Up
@@ -120,13 +121,13 @@ Lawrence, Kan.
 
 6:30 p.m. CT
 
-2
+1
 Days
-0
+17
 Hours
-15
+16
 Minutes
-37
+38
 Seconds
 Add To Calendar
 Text Only
@@ -637,6 +638,7 @@ Listen
 Live Stats
 History
 Explore Lawrence
+Skip Ad
 vs
 Kansas State
 
