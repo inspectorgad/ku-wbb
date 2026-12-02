@@ -11466,6 +11466,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6649993": {
+   "date": "2026-12-02",
+   "season": "2026",
+   "home": {
+    "name": "Cincinnati",
+    "seo": "cincinnati",
+    "score": 75,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Bellarmine",
+    "seo": "bellarmine",
+    "score": 42,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650173": {
    "date": "2026-11-05",
    "season": "2026",

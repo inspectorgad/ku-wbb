@@ -126,11 +126,11 @@ Lawrence, Kan.
 
 1
 Days
-7
+1
 Hours
-29
+10
 Minutes
-18
+7
 Seconds
 Add To Calendar
 Text Only
@@ -349,6 +349,7 @@ Nov 26(Thu)
 Game Center
 Box Score
 Recap
+Photos
 History
 
 Sponsored by:
@@ -370,6 +371,7 @@ Nov 27(Fri)
 Game Center
 Box Score
 Recap
+Photos
 History
 
 Sponsored by:
@@ -810,14 +812,14 @@ Listen
 History
 Related Videos
 All Videos
+Women's Basketball Media Availability
+Wednesday, December 02
 Women's Basketball Highlights vs Miami (Ohio)
 Friday, November 27
 Women's Basketball Highlights vs Washington State
 Thursday, November 26
 Women's Basketball Highlights vs Oral Roberts
 Wednesday, November 11
-Women's Basketball Highlights vs Drake
-Friday, November 06
 All Videos
 Related News
 All News
