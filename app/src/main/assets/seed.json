@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-02T23:19:53Z",
+ "generatedAt": "2026-12-03T05:31:19Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -21425,6 +21425,16 @@
   },
   {
    "season": "2026-27",
+   "team": "Baylor",
+   "seo": "baylor",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 9,
+   "overallL": 1,
+   "nationalRank": 25
+  },
+  {
+   "season": "2026-27",
    "team": "Iowa St.",
    "seo": "iowa-st",
    "confW": 0,
@@ -21432,16 +21442,6 @@
    "overallW": 9,
    "overallL": 1,
    "nationalRank": null
-  },
-  {
-   "season": "2026-27",
-   "team": "Baylor",
-   "seo": "baylor",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 8,
-   "overallL": 1,
-   "nationalRank": 25
   },
   {
    "season": "2026-27",
@@ -21467,16 +21467,6 @@
    "season": "2026-27",
    "team": "Oklahoma St.",
    "seo": "oklahoma-st",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 9,
-   "overallL": 2,
-   "nationalRank": null
-  },
-  {
-   "season": "2026-27",
-   "team": "UCF",
-   "seo": "ucf",
    "confW": 0,
    "confL": 0,
    "overallW": 9,
@@ -21511,6 +21501,16 @@
    "confL": 0,
    "overallW": 6,
    "overallL": 2,
+   "nationalRank": null
+  },
+  {
+   "season": "2026-27",
+   "team": "UCF",
+   "seo": "ucf",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 9,
+   "overallL": 3,
    "nationalRank": null
   },
   {
@@ -23955,15 +23955,6 @@
     "rating": 0.785
    },
    {
-    "team": "Iowa St.",
-    "key": "iowa st",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 16,
-    "pVsAverage": 0.6318,
-    "rating": 1.0064
-   },
-   {
     "team": "Baylor",
     "key": "baylor",
     "confW": 0,
@@ -23971,6 +23962,15 @@
     "remaining": 17,
     "pVsAverage": 0.6598,
     "rating": 1.0616
+   },
+   {
+    "team": "Iowa St.",
+    "key": "iowa st",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 16,
+    "pVsAverage": 0.6318,
+    "rating": 1.0064
    },
    {
     "team": "Houston",
@@ -24000,15 +24000,6 @@
     "rating": 1.0599
    },
    {
-    "team": "UCF",
-    "key": "ucf",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.213,
-    "rating": 0.1723
-   },
-   {
     "team": "Texas Tech",
     "key": "texas tech",
     "confW": 0,
@@ -24034,6 +24025,15 @@
     "remaining": 17,
     "pVsAverage": 0.2705,
     "rating": 0.3143
+   },
+   {
+    "team": "UCF",
+    "key": "ucf",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.213,
+    "rating": 0.1723
    },
    {
     "team": "Kansas St.",
