@@ -5205,6 +5205,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646153": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "home": {
+    "name": "Lipscomb",
+    "seo": "lipscomb",
+    "score": 60,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Belmont",
+    "seo": "belmont",
+    "score": 68,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646170": {
    "date": "2026-11-02",
    "season": "2026",
@@ -13235,6 +13257,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647266": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "home": {
+    "name": "Middle Tenn.",
+    "seo": "middle-tenn",
+    "score": 65,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Southern Ind.",
+    "seo": "southern-ind",
+    "score": 58,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647269": {
    "date": "2026-11-05",
    "season": "2026",
@@ -16924,6 +16968,28 @@
     "name": "Miami (OH)",
     "seo": "miami-oh",
     "score": 63,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6647887": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "home": {
+    "name": "UNCW",
+    "seo": "unc-wilmington",
+    "score": 49,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Bowling Green",
+    "seo": "bowling-green",
+    "score": 33,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -23223,6 +23289,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6648972": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "home": {
+    "name": "North Dakota St.",
+    "seo": "north-dakota-st",
+    "score": 92,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Concordia-M'head",
+    "seo": "concordia-mhead",
+    "score": 31,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6648976": {
    "date": "2026-11-02",
    "season": "2026",
@@ -27793,6 +27881,28 @@
     "seo": "towson",
     "score": 52,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6650606": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "home": {
+    "name": "Lehigh",
+    "seo": "lehigh",
+    "score": 55,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Fairfield",
+    "seo": "fairfield",
+    "score": 75,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
