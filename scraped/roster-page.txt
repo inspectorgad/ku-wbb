@@ -7,15 +7,6 @@ Scoreboard
 Coming Up
 View Calendar 
 Skip Ad
-Completed Event: Women's Basketball versus #25 Nebraska on November 14, 2026 , Loss , 73, to, 105
-Final
-Nov 14
-Women's Basketball
-73
-vs #25 Nebraska
-105
-Story Recap
-Boxscore
 Completed Event: Women's Basketball at #17 Minnesota on November 18, 2026 , Loss , 58, to, 76
 Final
 Nov 18
@@ -52,15 +43,15 @@ vs Miami (OH)
 63
 Story Recap
 Boxscore
-Upcoming Event: Women's Basketball versus Missouri State on December 3, 2026 at 6:30 p.m. CT
-Thu. 12/03/26
--
-6:30 p.m. CT
+Completed Event: Women's Basketball versus Missouri State on December 3, 2026 , Win , 57, to, 49
+Final
+Dec 3
 Women's Basketball
+57
 vs Missouri State
-Audio
-Video
-Stats
+49
+Story Recap
+Boxscore
 Upcoming Event: Women's Basketball versus Kansas City on December 6, 2026 at 12 p.m. CT
 Sun. 12/06/26
 -
@@ -93,6 +84,14 @@ Wed. 12/16/26
 6:30 p.m. CT
 Women's Basketball
 vs Lindenwood
+Audio
+Stats
+Upcoming Event: Women's Basketball versus Oklahoma State on December 20, 2026 at 2 p.m. CT
+Sun. 12/20/26
+-
+2 p.m. CT
+Women's Basketball
+vs Oklahoma State
 Audio
 Stats
 MENU
@@ -386,20 +385,20 @@ chuck.holl@ku.edu
 Full Bio 
 for Chuck Hollwedel
 Related News
+Defense Shines as Kansas Downs Missouri State, 57-49
+Thursday, December 03
 Jayhawks Back at Home Thursday Night to Host Missouri State
 Wednesday, December 02
 Hawk Talk with Brandon Schneider Schedule Announced
 Tuesday, December 01
-Kansas Takes Down Miami (Ohio) in Cancun Finale
-Friday, November 27
 All News
 Related Videos
+Women's Basketball Highlights vs Missouri State
+Thursday, December 03
 Women's Basketball Media Availability
 Wednesday, December 02
 Women's Basketball Highlights vs Miami (Ohio)
 Friday, November 27
-Women's Basketball Highlights vs Washington State
-Thursday, November 26
 All Videos
 Skip Ad
 Skip Ad

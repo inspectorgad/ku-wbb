@@ -7,15 +7,6 @@ Scoreboard
 Coming Up
 View Calendar 
 Skip Ad
-Completed Event: Women's Basketball versus #25 Nebraska on November 14, 2026 , Loss , 73, to, 105
-Final
-Nov 14
-Women's Basketball
-73
-vs #25 Nebraska
-105
-Story Recap
-Boxscore
 Completed Event: Women's Basketball at #17 Minnesota on November 18, 2026 , Loss , 58, to, 76
 Final
 Nov 18
@@ -52,15 +43,15 @@ vs Miami (OH)
 63
 Story Recap
 Boxscore
-Upcoming Event: Women's Basketball versus Missouri State on December 3, 2026 at 6:30 p.m. CT
-Thu. 12/03/26
--
-6:30 p.m. CT
+Completed Event: Women's Basketball versus Missouri State on December 3, 2026 , Win , 57, to, 49
+Final
+Dec 3
 Women's Basketball
+57
 vs Missouri State
-Audio
-Video
-Stats
+49
+Story Recap
+Boxscore
 Upcoming Event: Women's Basketball versus Kansas City on December 6, 2026 at 12 p.m. CT
 Sun. 12/06/26
 -
@@ -95,6 +86,14 @@ Women's Basketball
 vs Lindenwood
 Audio
 Stats
+Upcoming Event: Women's Basketball versus Oklahoma State on December 20, 2026 at 2 p.m. CT
+Sun. 12/20/26
+-
+2 p.m. CT
+Women's Basketball
+vs Oklahoma State
+Audio
+Stats
 MENU
 Toggle Navigation
 , Opens in new window
@@ -126,13 +125,13 @@ Lawrence, Kan.
 2
 days
 days
-15
+11
 hrs
 hours
-20
+42
 mins
 minutes
-50
+43
 secs
 seconds
 Add To Calendar
@@ -145,11 +144,11 @@ List View
 Table View not selected
 Overall
 Wins
-5
+6
 Losses
 3
 Overall Percentage
-.625
+.667
 Conf
 Wins
 0
@@ -158,10 +157,10 @@ Losses
 Conference Percentage
 .000
 Streak
-W2
+W3
 Home
 Wins
-3
+4
 Losses
 0
 Away
@@ -388,16 +387,16 @@ Lawrence, Kan.
 
 TV: ESPN+
 
-Dec 3
-(Thu)
+W, 57-49
 
+Dec 3(Thu)
 6:30 p.m. CT
 
 Game Center
-Watch
-Listen
-Live Stats
-Preview
+Box Score
+Recap
+Photos
+History
 Explore Lawrence
 Game Info
 vs
@@ -815,25 +814,25 @@ Listen
 History
 Related Videos
 All Videos
+Women's Basketball Highlights vs Missouri State
+Thursday, December 03
 Women's Basketball Media Availability
 Wednesday, December 02
 Women's Basketball Highlights vs Miami (Ohio)
 Friday, November 27
 Women's Basketball Highlights vs Washington State
 Thursday, November 26
-Women's Basketball Highlights vs Oral Roberts
-Wednesday, November 11
 All Videos
 Related News
 All News
+Defense Shines as Kansas Downs Missouri State, 57-49
+Thursday, December 03
 Jayhawks Back at Home Thursday Night to Host Missouri State
 Wednesday, December 02
 Hawk Talk with Brandon Schneider Schedule Announced
 Tuesday, December 01
 Kansas Takes Down Miami (Ohio) in Cancun Finale
 Friday, November 27
-Jayhawks Open Cancun Challenge with 69-58 Win Over Washington State
-Thursday, November 26
 All News
 Footer
 Home of the Kansas Jayhawks | © 2026 Kansas Athletics, Inc.
