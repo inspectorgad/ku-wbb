@@ -198,7 +198,8 @@
   "2026-11-30": true,
   "2026-12-01": true,
   "2026-12-02": true,
-  "2026-12-03": true
+  "2026-12-03": true,
+  "2026-12-04": true
  },
  "games": {
   "6515413": {
@@ -511,10 +512,10 @@
   },
   "6647855": {
    "date": "2026-12-03",
-   "final": false,
+   "final": true,
    "home": "Kansas",
    "away": "Missouri St.",
-   "boxscored": false
+   "boxscored": true
   }
  },
  "big12Games": {
@@ -9604,6 +9605,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646787": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "home": {
+    "name": "Kansas St.",
+    "seo": "kansas-st",
+    "score": 64,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "UNI",
+    "seo": "uni",
+    "score": 57,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646812": {
    "date": "2026-11-27",
    "season": "2026",
@@ -9773,6 +9796,28 @@
     "name": "Massachusetts",
     "seo": "massachusetts",
     "score": 63,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6647007": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "home": {
+    "name": "West Virginia",
+    "seo": "west-virginia",
+    "score": 85,
+    "winner": true,
+    "rank": 23,
+    "inConference": true
+   },
+   "away": {
+    "name": "Mount St. Mary's",
+    "seo": "mt-st-marys",
+    "score": 37,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -10675,6 +10720,28 @@
     "name": "Miami (OH)",
     "seo": "miami-oh",
     "score": 63,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6647855": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "home": {
+    "name": "Kansas",
+    "seo": "kansas",
+    "score": 57,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Missouri St.",
+    "seo": "missouri-st",
+    "score": 49,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -12086,6 +12153,28 @@
     "winner": false,
     "rank": null,
     "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6660896": {
+   "date": "2026-12-03",
+   "season": "2026",
+   "home": {
+    "name": "Memphis",
+    "seo": "memphis",
+    "score": 50,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "TCU",
+    "seo": "tcu",
+    "score": 69,
+    "winner": true,
+    "rank": 15,
+    "inConference": true
    },
    "conferenceGame": false,
    "bracket": false
