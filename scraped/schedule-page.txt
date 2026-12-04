@@ -129,10 +129,10 @@ days
 15
 hrs
 hours
-28
+20
 mins
 minutes
-42
+50
 secs
 seconds
 Add To Calendar
