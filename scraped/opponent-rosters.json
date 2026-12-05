@@ -1,7 +1,7 @@
 {
  "arizona st": {
   "url": "https://thesundevils.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:31:12.997Z",
+  "fetchedAt": "2026-12-05T09:44:22.306Z",
   "parserVersion": 2,
   "players": [
    {
@@ -125,7 +125,7 @@
  },
  "arizona": {
   "url": "https://arizonawildcats.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:31:22.499Z",
+  "fetchedAt": "2026-12-05T09:44:31.501Z",
   "parserVersion": 2,
   "players": [
    {
@@ -249,7 +249,7 @@
  },
  "baylor": {
   "url": "https://baylorbears.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:31:31.998Z",
+  "fetchedAt": "2026-12-05T09:44:40.969Z",
   "parserVersion": 2,
   "players": [
    {
@@ -364,7 +364,7 @@
  },
  "byu": {
   "url": "https://byucougars.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:31:41.613Z",
+  "fetchedAt": "2026-12-05T09:44:50.442Z",
   "parserVersion": 2,
   "players": [
    {
@@ -443,7 +443,7 @@
  },
  "cincinnati": {
   "url": "https://gobearcats.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:31:51.036Z",
+  "fetchedAt": "2026-12-05T09:44:59.669Z",
   "parserVersion": 2,
   "players": [
    {
@@ -576,7 +576,7 @@
  },
  "colorado": {
   "url": "https://cubuffs.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:32:00.484Z",
+  "fetchedAt": "2026-12-05T09:45:08.789Z",
   "parserVersion": 2,
   "players": [
    {
@@ -612,7 +612,7 @@
     "position": "G",
     "height": "6-2",
     "academicYear": "Fr.",
-    "hometown": "Minneapolis, Minn.",
+    "hometown": "St. Michael, Minn.",
     "lastSchool": "St. Michael-Albertville High School"
    },
    {
@@ -709,7 +709,7 @@
  },
  "houston": {
   "url": "https://uhcougars.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:32:09.737Z",
+  "fetchedAt": "2026-12-05T09:45:17.998Z",
   "parserVersion": 2,
   "players": [
    {
@@ -833,7 +833,7 @@
  },
  "iowa st": {
   "url": "https://cyclones.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:32:19.172Z",
+  "fetchedAt": "2026-12-05T09:45:27.072Z",
   "parserVersion": 2,
   "players": [
    {
@@ -957,7 +957,7 @@
  },
  "kansas st": {
   "url": "https://kstatesports.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:32:28.879Z",
+  "fetchedAt": "2026-12-05T09:45:36.260Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1072,7 +1072,7 @@
  },
  "oklahoma st": {
   "url": "https://okstate.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:32:38.321Z",
+  "fetchedAt": "2026-12-05T09:45:45.682Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1187,7 +1187,7 @@
  },
  "south dakota st": {
   "url": "https://gojacks.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:32:47.558Z",
+  "fetchedAt": "2026-12-05T09:45:54.733Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1311,7 +1311,7 @@
  },
  "tcu": {
   "url": "https://gofrogs.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:32:57.010Z",
+  "fetchedAt": "2026-12-05T09:46:03.854Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1426,7 +1426,7 @@
  },
  "texas tech": {
   "url": "https://texastech.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:33:06.750Z",
+  "fetchedAt": "2026-12-05T09:46:12.774Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1568,7 +1568,7 @@
  },
  "ucf": {
   "url": "https://ucfknights.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:33:16.264Z",
+  "fetchedAt": "2026-12-05T09:46:22.361Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1692,7 +1692,7 @@
  },
  "utah": {
   "url": "https://utahutes.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:33:25.866Z",
+  "fetchedAt": "2026-12-05T09:46:31.496Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1816,7 +1816,7 @@
  },
  "west virginia": {
   "url": "https://wvusports.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-11-28T03:33:35.325Z",
+  "fetchedAt": "2026-12-05T09:46:40.764Z",
   "parserVersion": 2,
   "players": [
    {

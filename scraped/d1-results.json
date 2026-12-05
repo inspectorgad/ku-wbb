@@ -3469,6 +3469,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6645900": {
+   "date": "2026-12-04",
+   "season": "2026",
+   "home": {
+    "name": "Gonzaga",
+    "seo": "gonzaga",
+    "score": 87,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Yale",
+    "seo": "yale",
+    "score": 45,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6645910": {
    "date": "2026-11-30",
    "season": "2026",
@@ -16046,6 +16068,28 @@
     "name": "Kent St.",
     "seo": "kent-st",
     "score": 57,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6647583": {
+   "date": "2026-12-04",
+   "season": "2026",
+   "home": {
+    "name": "San Francisco",
+    "seo": "san-francisco",
+    "score": 86,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Boise St.",
+    "seo": "boise-st",
+    "score": 81,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -32459,6 +32503,28 @@
     "seo": "stephen-f-austin",
     "score": 70,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6651701": {
+   "date": "2026-12-04",
+   "season": "2026",
+   "home": {
+    "name": "Omaha",
+    "seo": "neb-omaha",
+    "score": 74,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "SFA",
+    "seo": "stephen-f-austin",
+    "score": 79,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
