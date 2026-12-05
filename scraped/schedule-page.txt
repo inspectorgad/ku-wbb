@@ -122,16 +122,16 @@ Lawrence, Kan.
 
 12 p.m. CT
 
-1
+0
 days
 days
-3
+23
 hrs
 hours
-19
+36
 mins
 minutes
-52
+54
 secs
 seconds
 Add To Calendar
@@ -416,8 +416,9 @@ Game Center
 Watch
 Listen
 Live Stats
-History
+Preview
 Explore Lawrence
+Game Info
 vs
 North Dakota State
 
@@ -825,14 +826,14 @@ Thursday, November 26
 All Videos
 Related News
 All News
+Kansas to Face Kansas City Sunday at Allen Fieldhouse
+Saturday, December 05
 Defense Shines as Kansas Downs Missouri State, 57-49
 Thursday, December 03
 Jayhawks Back at Home Thursday Night to Host Missouri State
 Wednesday, December 02
 Hawk Talk with Brandon Schneider Schedule Announced
 Tuesday, December 01
-Kansas Takes Down Miami (Ohio) in Cancun Finale
-Friday, November 27
 All News
 Footer
 Home of the Kansas Jayhawks | © 2026 Kansas Athletics, Inc.

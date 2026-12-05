@@ -25403,6 +25403,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6649423": {
+   "date": "2026-12-05",
+   "season": "2026",
+   "home": {
+    "name": "Dartmouth",
+    "seo": "dartmouth",
+    "score": 60,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Iona",
+    "seo": "iona",
+    "score": 69,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6649435": {
    "date": "2026-11-05",
    "season": "2026",
