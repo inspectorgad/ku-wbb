@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-05T09:46:40Z",
+ "generatedAt": "2026-12-06T02:43:44Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -21953,16 +21953,6 @@
   },
   {
    "season": "2026-27",
-   "team": "BYU",
-   "seo": "byu",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 9,
-   "overallL": 1,
-   "nationalRank": null
-  },
-  {
-   "season": "2026-27",
    "team": "Baylor",
    "seo": "baylor",
    "confW": 0,
@@ -22000,6 +21990,16 @@
    "overallW": 9,
    "overallL": 1,
    "nationalRank": 23
+  },
+  {
+   "season": "2026-27",
+   "team": "BYU",
+   "seo": "byu",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 9,
+   "overallL": 2,
+   "nationalRank": null
   },
   {
    "season": "2026-27",
@@ -24476,15 +24476,6 @@
     "rating": 1.3527
    },
    {
-    "team": "BYU",
-    "key": "byu",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.5125,
-    "rating": 0.785
-   },
-   {
     "team": "Baylor",
     "key": "baylor",
     "confW": 0,
@@ -24519,6 +24510,15 @@
     "remaining": 17,
     "pVsAverage": 0.664,
     "rating": 1.07
+   },
+   {
+    "team": "BYU",
+    "key": "byu",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.5125,
+    "rating": 0.785
    },
    {
     "team": "Oklahoma St.",
