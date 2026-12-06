@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-06T02:43:44Z",
+ "generatedAt": "2026-12-06T09:26:26Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -22023,8 +22023,8 @@
   },
   {
    "season": "2026-27",
-   "team": "Utah",
-   "seo": "utah",
+   "team": "Arizona",
+   "seo": "arizona",
    "confW": 0,
    "confL": 0,
    "overallW": 7,
@@ -22033,11 +22033,11 @@
   },
   {
    "season": "2026-27",
-   "team": "Arizona",
-   "seo": "arizona",
+   "team": "Utah",
+   "seo": "utah",
    "confW": 0,
    "confL": 0,
-   "overallW": 6,
+   "overallW": 7,
    "overallL": 2,
    "nationalRank": null
   },
@@ -24539,15 +24539,6 @@
     "rating": 1.0193
    },
    {
-    "team": "Utah",
-    "key": "utah",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.4838,
-    "rating": 0.7332
-   },
-   {
     "team": "Arizona",
     "key": "arizona",
     "confW": 0,
@@ -24555,6 +24546,15 @@
     "remaining": 17,
     "pVsAverage": 0.2705,
     "rating": 0.3143
+   },
+   {
+    "team": "Utah",
+    "key": "utah",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.4838,
+    "rating": 0.7332
    },
    {
     "team": "UCF",
