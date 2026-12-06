@@ -262,17 +262,5 @@
   "time": null,
   "tv": null,
   "event": "Big 12 Women's Basketball Tournament"
- },
- {
-  "date": "2026-12-06",
-  "opponent": "Kansas City",
-  "opponentRank": null,
-  "site": "home",
-  "home": true,
-  "venue": null,
-  "city": null,
-  "time": "12:00",
-  "tv": null,
-  "event": null
  }
 ]
