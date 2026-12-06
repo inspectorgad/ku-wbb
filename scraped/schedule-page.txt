@@ -53,7 +53,9 @@ vs Missouri State
 Story Recap
 Boxscore
 Upcoming Event: Women's Basketball versus Kansas City on December 6, 2026 at 12 p.m. CT
-Live
+Sun. 12/06/26
+-
+12 p.m. CT
 Women's Basketball
 vs Kansas City
 Audio
@@ -123,13 +125,13 @@ Lawrence, Kan.
 4
 days
 days
-6
+4
 hrs
 hours
-19
+20
 mins
 minutes
-8
+53
 secs
 seconds
 Add To Calendar
@@ -142,11 +144,11 @@ List View
 Table View not selected
 Overall
 Wins
-6
+7
 Losses
 3
 Overall Percentage
-.667
+.700
 Conf
 Wins
 0
@@ -155,10 +157,10 @@ Losses
 Conference Percentage
 .000
 Streak
-W3
+W4
 Home
 Wins
-4
+5
 Losses
 0
 Away
@@ -405,16 +407,15 @@ Lawrence, Kan.
 
 TV: ESPN+
 
-Dec 6
-(Sun)
+W, 86-60
 
+Dec 6(Sun)
 12 p.m. CT
 
 Game Center
-Watch
-Listen
-Live Stats
-Preview
+Box Score
+Photos
+History
 Explore Lawrence
 Game Info
 vs

@@ -521,10 +521,10 @@
   },
   "6647856": {
    "date": "2026-12-06",
-   "final": false,
+   "final": true,
    "home": "Kansas",
    "away": "Kansas City",
-   "boxscored": false
+   "boxscored": true
   }
  },
  "big12Games": {
@@ -10795,6 +10795,28 @@
     "name": "Missouri St.",
     "seo": "missouri-st",
     "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6647856": {
+   "date": "2026-12-06",
+   "season": "2026",
+   "home": {
+    "name": "Kansas",
+    "seo": "kansas",
+    "score": 86,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Kansas City",
+    "seo": "umkc",
+    "score": 60,
     "winner": false,
     "rank": null,
     "inConference": false
