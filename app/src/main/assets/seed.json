@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-06T23:37:18Z",
+ "generatedAt": "2026-12-07T02:53:13Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -22545,7 +22545,7 @@
    "confW": 0,
    "confL": 0,
    "overallW": 11,
-   "overallL": 0,
+   "overallL": 1,
    "nationalRank": 15
   },
   {
