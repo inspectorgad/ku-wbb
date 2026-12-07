@@ -124,13 +124,13 @@ Lawrence, Kan.
 3
 days
 days
-7
+1
 hrs
 hours
-1
+16
 mins
 minutes
-17
+9
 secs
 seconds
 Add To Calendar
@@ -473,7 +473,6 @@ Listen
 Live Stats
 History
 Explore Lawrence
-Skip Ad
 vs
 Oklahoma State
 
