@@ -36,7 +36,8 @@
   "2026-12-04": true,
   "2026-12-05": true,
   "2026-12-06": true,
-  "2026-12-07": true
+  "2026-12-07": true,
+  "2026-12-08": true
  },
  "games": {
   "6645408": {
@@ -1089,6 +1090,28 @@
     "seo": "towson",
     "score": 67,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6645538": {
+   "date": "2026-12-07",
+   "season": "2026",
+   "home": {
+    "name": "UMBC",
+    "seo": "umbc",
+    "score": 79,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Coppin St.",
+    "seo": "coppin-st",
+    "score": 52,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -4857,6 +4880,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646026": {
+   "date": "2026-12-07",
+   "season": "2026",
+   "home": {
+    "name": "Houston Christian",
+    "seo": "houston-christian",
+    "score": 54,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Princeton",
+    "seo": "princeton",
+    "score": 75,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646044": {
    "date": "2026-11-02",
    "season": "2026",
@@ -7915,6 +7960,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646429": {
+   "date": "2026-12-07",
+   "season": "2026",
+   "home": {
+    "name": "Grand Canyon",
+    "seo": "grand-canyon",
+    "score": 74,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Southeast Mo. St.",
+    "seo": "southeast-mo-st",
+    "score": 58,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646432": {
    "date": "2026-11-05",
    "season": "2026",
@@ -10423,6 +10490,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646708": {
+   "date": "2026-12-07",
+   "season": "2026",
+   "home": {
+    "name": "Navy",
+    "seo": "navy",
+    "score": 58,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "George Mason",
+    "seo": "george-mason",
+    "score": 63,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646711": {
    "date": "2026-11-03",
    "season": "2026",
@@ -12469,6 +12558,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646946": {
+   "date": "2026-12-07",
+   "season": "2026",
+   "home": {
+    "name": "Massachusetts",
+    "seo": "massachusetts",
+    "score": 79,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Holy Cross",
+    "seo": "holy-cross",
+    "score": 62,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646950": {
    "date": "2026-11-02",
    "season": "2026",
@@ -12617,6 +12728,28 @@
     "seo": "texas-am",
     "score": 67,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6646984": {
+   "date": "2026-12-07",
+   "season": "2026",
+   "home": {
+    "name": "SIUE",
+    "seo": "siu-edwardsville",
+    "score": 72,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Southern Ill.",
+    "seo": "southern-ill",
+    "score": 64,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -14361,6 +14494,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647198": {
+   "date": "2026-12-07",
+   "season": "2026",
+   "home": {
+    "name": "Maryland",
+    "seo": "maryland",
+    "score": 88,
+    "winner": true,
+    "rank": 16,
+    "inConference": false
+   },
+   "away": {
+    "name": "Lehigh",
+    "seo": "lehigh",
+    "score": 39,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647201": {
    "date": "2026-11-05",
    "season": "2026",
@@ -14882,6 +15037,28 @@
     "name": "Ind.-Southeast",
     "seo": "indiana-southeast",
     "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6647259": {
+   "date": "2026-12-07",
+   "season": "2026",
+   "home": {
+    "name": "Michigan",
+    "seo": "michigan",
+    "score": 109,
+    "winner": true,
+    "rank": 2,
+    "inConference": false
+   },
+   "away": {
+    "name": "Kent St.",
+    "seo": "kent-st",
+    "score": 33,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -21570,6 +21747,28 @@
     "name": "Florida A&M",
     "seo": "florida-am",
     "score": 57,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6648241": {
+   "date": "2026-12-07",
+   "season": "2026",
+   "home": {
+    "name": "Stetson",
+    "seo": "stetson",
+    "score": 133,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Fort Lauderdale",
+    "seo": "fort-lauderdale",
+    "score": 31,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -35283,6 +35482,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651687": {
+   "date": "2026-12-07",
+   "season": "2026",
+   "home": {
+    "name": "UCF",
+    "seo": "ucf",
+    "score": 98,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Morgan St.",
+    "seo": "morgan-st",
+    "score": 58,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651695": {
    "date": "2026-11-17",
    "season": "2026",
@@ -36031,6 +36252,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651842": {
+   "date": "2026-12-07",
+   "season": "2026",
+   "home": {
+    "name": "Ark.-Pine Bluff",
+    "seo": "ark-pine-bluff",
+    "score": 80,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "LeMoyne-Owen",
+    "seo": "lemoyne-owen",
+    "score": 48,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651844": {
    "date": "2026-11-11",
    "season": "2026",
@@ -36091,6 +36334,28 @@
     "seo": "binghamton",
     "score": 54,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6651850": {
+   "date": "2026-12-07",
+   "season": "2026",
+   "home": {
+    "name": "Rhode Island",
+    "seo": "rhode-island",
+    "score": 72,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Providence",
+    "seo": "providence",
+    "score": 48,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -39170,6 +39435,28 @@
     "name": "Ark.-Pine Bluff",
     "seo": "ark-pine-bluff",
     "score": 56,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6661596": {
+   "date": "2026-12-07",
+   "season": "2026",
+   "home": {
+    "name": "Louisiana Tech",
+    "seo": "louisiana-tech",
+    "score": 78,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Memphis",
+    "seo": "memphis",
+    "score": 57,
     "winner": false,
     "rank": null,
     "inConference": false
