@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-08T03:10:24Z",
+ "generatedAt": "2026-12-08T05:47:44Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -22558,17 +22558,6 @@
   },
   {
    "season": "2026-27",
-   "team": "Houston",
-   "seo": "houston",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 9,
-   "overallL": 1,
-   "nationalRank": null,
-   "netRank": 68
-  },
-  {
-   "season": "2026-27",
    "team": "West Virginia",
    "seo": "west-virginia",
    "confW": 0,
@@ -22588,6 +22577,17 @@
    "overallL": 2,
    "nationalRank": null,
    "netRank": 38
+  },
+  {
+   "season": "2026-27",
+   "team": "Houston",
+   "seo": "houston",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 9,
+   "overallL": 2,
+   "nationalRank": null,
+   "netRank": 68
   },
   {
    "season": "2026-27",
@@ -25082,15 +25082,6 @@
     "rating": 1.1609
    },
    {
-    "team": "Houston",
-    "key": "houston",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.4053,
-    "rating": 0.8921
-   },
-   {
     "team": "West Virginia",
     "key": "west virginia",
     "confW": 0,
@@ -25107,6 +25098,15 @@
     "remaining": 17,
     "pVsAverage": 0.6068,
     "rating": 1.2614
+   },
+   {
+    "team": "Houston",
+    "key": "houston",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.4053,
+    "rating": 0.8921
    },
    {
     "team": "Texas Tech",
