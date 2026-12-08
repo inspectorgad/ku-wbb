@@ -10908,6 +10908,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646742": {
+   "date": "2026-12-08",
+   "season": "2026",
+   "home": {
+    "name": "Bucknell",
+    "seo": "bucknell",
+    "score": 79,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Susquehanna",
+    "seo": "susquehanna",
+    "score": 24,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646743": {
    "date": "2026-11-03",
    "season": "2026",
@@ -16643,6 +16665,28 @@
     "name": "Norfolk St.",
     "seo": "norfolk-st",
     "score": 36,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6647474": {
+   "date": "2026-12-08",
+   "season": "2026",
+   "home": {
+    "name": "Norfolk St.",
+    "seo": "norfolk-st",
+    "score": 74,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Chowan",
+    "seo": "chowan",
+    "score": 45,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -26962,6 +27006,28 @@
     "seo": "washington-st",
     "score": 63,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6649190": {
+   "date": "2026-12-08",
+   "season": "2026",
+   "home": {
+    "name": "Fla. Atlantic",
+    "seo": "fla-atlantic",
+    "score": 60,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Stony Brook",
+    "seo": "stony-brook",
+    "score": 63,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
@@ -39127,6 +39193,28 @@
     "name": "St. Bonaventure",
     "seo": "st-bonaventure",
     "score": 48,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6660964": {
+   "date": "2026-12-08",
+   "season": "2026",
+   "home": {
+    "name": "Cornell",
+    "seo": "cornell",
+    "score": 57,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "St. Bonaventure",
+    "seo": "st-bonaventure",
+    "score": 60,
     "winner": true,
     "rank": null,
     "inConference": false
