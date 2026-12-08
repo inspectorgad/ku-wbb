@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-07T23:13:50Z",
+ "generatedAt": "2026-12-08T03:10:24Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -22624,6 +22624,17 @@
   },
   {
    "season": "2026-27",
+   "team": "UCF",
+   "seo": "ucf",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 10,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 165
+  },
+  {
+   "season": "2026-27",
    "team": "Kansas St.",
    "seo": "kansas-st",
    "confW": 0,
@@ -22643,17 +22654,6 @@
    "overallL": 3,
    "nationalRank": null,
    "netRank": 26
-  },
-  {
-   "season": "2026-27",
-   "team": "UCF",
-   "seo": "ucf",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 9,
-   "overallL": 3,
-   "nationalRank": null,
-   "netRank": 165
   },
   {
    "season": "2026-27",
@@ -25136,6 +25136,15 @@
     "rating": 0.6936
    },
    {
+    "team": "UCF",
+    "key": "ucf",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.1092,
+    "rating": 0.1176
+   },
+   {
     "team": "Kansas St.",
     "key": "kansas st",
     "confW": 0,
@@ -25152,15 +25161,6 @@
     "remaining": 16,
     "pVsAverage": 0.7109,
     "rating": 1.4718
-   },
-   {
-    "team": "UCF",
-    "key": "ucf",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.1092,
-    "rating": 0.1176
    },
    {
     "team": "Cincinnati",
