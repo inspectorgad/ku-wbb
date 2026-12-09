@@ -10607,6 +10607,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647761": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "Baylor",
+    "seo": "baylor",
+    "score": 115,
+    "winner": true,
+    "rank": 24,
+    "inConference": true
+   },
+   "away": {
+    "name": "Texas Southern",
+    "seo": "texas-southern",
+    "score": 51,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647779": {
    "date": "2026-11-04",
    "season": "2026",

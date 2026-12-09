@@ -123,13 +123,13 @@ Lawrence, Kan.
 1
 days
 days
-10
+5
 hrs
 hours
-56
+9
 mins
 minutes
-11
+19
 secs
 seconds
 Add To Calendar
@@ -434,8 +434,9 @@ Game Center
 Watch
 Listen
 Live Stats
-History
+Preview
 Explore Lawrence
+Game Info
 vs
 Northwestern
 
@@ -813,25 +814,25 @@ Listen
 History
 Related Videos
 All Videos
+Hawk Talk with Brandon Schneider
+Wednesday, December 09
 Women's Basketball Highlights vs Missouri State
 Thursday, December 03
 Women's Basketball Media Availability
 Wednesday, December 02
 Women's Basketball Highlights vs Miami (Ohio)
 Friday, November 27
-Women's Basketball Highlights vs Washington State
-Thursday, November 26
 All Videos
 Related News
 All News
+Kansas Matches up with North Dakota State Thursday
+Wednesday, December 09
 Jayhawks Add Three Prep Prospects in Early Signing Period
 Tuesday, December 08
 Strong First Half Guides Kansas Past Kansas City, 86-60
 Sunday, December 06
 Kansas to Face Kansas City Sunday at Allen Fieldhouse
 Saturday, December 05
-Defense Shines as Kansas Downs Missouri State, 57-49
-Thursday, December 03
 All News
 Footer
 Home of the Kansas Jayhawks | © 2026 Kansas Athletics, Inc.
