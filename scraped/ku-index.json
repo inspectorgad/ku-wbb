@@ -10285,6 +10285,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647338": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "Iowa",
+    "seo": "iowa",
+    "score": 65,
+    "winner": true,
+    "rank": 8,
+    "inConference": false
+   },
+   "away": {
+    "name": "Iowa St.",
+    "seo": "iowa-st",
+    "score": 51,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647339": {
    "date": "2026-11-07",
    "season": "2026",
