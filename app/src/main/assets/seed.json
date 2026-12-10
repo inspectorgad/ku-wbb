@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-10T00:20:01Z",
+ "generatedAt": "2026-12-10T04:33:07Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -22547,17 +22547,6 @@
   },
   {
    "season": "2026-27",
-   "team": "Iowa St.",
-   "seo": "iowa-st",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 10,
-   "overallL": 1,
-   "nationalRank": null,
-   "netRank": 45
-  },
-  {
-   "season": "2026-27",
    "team": "West Virginia",
    "seo": "west-virginia",
    "confW": 0,
@@ -22577,6 +22566,17 @@
    "overallL": 2,
    "nationalRank": null,
    "netRank": 39
+  },
+  {
+   "season": "2026-27",
+   "team": "Iowa St.",
+   "seo": "iowa-st",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 10,
+   "overallL": 2,
+   "nationalRank": null,
+   "netRank": 45
   },
   {
    "season": "2026-27",
@@ -25073,15 +25073,6 @@
     "rating": 1.8568
    },
    {
-    "team": "Iowa St.",
-    "key": "iowa st",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 16,
-    "pVsAverage": 0.5518,
-    "rating": 1.1609
-   },
-   {
     "team": "West Virginia",
     "key": "west virginia",
     "confW": 0,
@@ -25098,6 +25089,15 @@
     "remaining": 17,
     "pVsAverage": 0.598,
     "rating": 1.2463
+   },
+   {
+    "team": "Iowa St.",
+    "key": "iowa st",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 16,
+    "pVsAverage": 0.5518,
+    "rating": 1.1609
    },
    {
     "team": "Houston",
