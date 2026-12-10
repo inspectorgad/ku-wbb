@@ -123,13 +123,13 @@ Lawrence, Kan.
 1
 days
 days
-5
+0
 hrs
 hours
 9
 mins
 minutes
-19
+59
 secs
 seconds
 Add To Calendar

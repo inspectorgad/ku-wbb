@@ -204,7 +204,8 @@
   "2026-12-06": true,
   "2026-12-07": true,
   "2026-12-08": true,
-  "2026-12-09": true
+  "2026-12-09": true,
+  "2026-12-10": true
  },
  "games": {
   "6515413": {
@@ -528,6 +529,13 @@
    "home": "Kansas",
    "away": "Kansas City",
    "boxscored": true
+  },
+  "6647857": {
+   "date": "2026-12-10",
+   "final": false,
+   "home": "Kansas",
+   "away": "North Dakota St.",
+   "boxscored": false
   }
  },
  "big12Games": {
@@ -9001,6 +9009,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6645783": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "Arizona",
+    "seo": "arizona",
+    "score": 82,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Southeast Mo. St.",
+    "seo": "southeast-mo-st",
+    "score": 50,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646072": {
    "date": "2026-11-05",
    "season": "2026",
@@ -12297,6 +12327,28 @@
     "winner": false,
     "rank": 22,
     "inConference": true
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6651495": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "BYU",
+    "seo": "byu",
+    "score": 70,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Southern Utah",
+    "seo": "southern-utah",
+    "score": 57,
+    "winner": false,
+    "rank": null,
+    "inConference": false
    },
    "conferenceGame": false,
    "bracket": false

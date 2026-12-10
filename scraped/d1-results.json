@@ -38,7 +38,8 @@
   "2026-12-06": true,
   "2026-12-07": true,
   "2026-12-08": true,
-  "2026-12-09": true
+  "2026-12-09": true,
+  "2026-12-10": true
  },
  "games": {
   "6645408": {
@@ -3011,6 +3012,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6645783": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "Arizona",
+    "seo": "arizona",
+    "score": 82,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Southeast Mo. St.",
+    "seo": "southeast-mo-st",
+    "score": 50,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6645800": {
    "date": "2026-11-02",
    "season": "2026",
@@ -3818,6 +3841,28 @@
     "name": "Yale",
     "seo": "yale",
     "score": 68,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6645903": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "Yale",
+    "seo": "yale",
+    "score": 72,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Saint Peter's",
+    "seo": "st-peters",
+    "score": 56,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -18653,6 +18698,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647735": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "Southern Ill.",
+    "seo": "southern-ill",
+    "score": 68,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Little Rock",
+    "seo": "ualr",
+    "score": 50,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647740": {
    "date": "2026-11-02",
    "season": "2026",
@@ -22607,6 +22674,28 @@
     "seo": "st-marys-ca",
     "score": 48,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6648325": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "Saint Mary's (CA)",
+    "seo": "st-marys-ca",
+    "score": 59,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "San Diego St.",
+    "seo": "san-diego-st",
+    "score": 87,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
@@ -35505,6 +35594,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651495": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "BYU",
+    "seo": "byu",
+    "score": 70,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Southern Utah",
+    "seo": "southern-utah",
+    "score": 57,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651497": {
    "date": "2026-11-14",
    "season": "2026",
@@ -35874,6 +35985,28 @@
     "score": 52,
     "winner": true,
     "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6651583": {
+   "date": "2026-12-09",
+   "season": "2026",
+   "home": {
+    "name": "Davidson",
+    "seo": "davidson",
+    "score": 66,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Vanderbilt",
+    "seo": "vanderbilt",
+    "score": 82,
+    "winner": true,
+    "rank": 13,
     "inConference": false
    },
    "conferenceGame": false,
