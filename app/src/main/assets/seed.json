@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-09T19:20:41Z",
+ "generatedAt": "2026-12-10T00:20:01Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -22573,7 +22573,7 @@
    "seo": "byu",
    "confW": 0,
    "confL": 0,
-   "overallW": 9,
+   "overallW": 10,
    "overallL": 2,
    "nationalRank": null,
    "netRank": 39
@@ -22588,6 +22588,17 @@
    "overallL": 2,
    "nationalRank": null,
    "netRank": 81
+  },
+  {
+   "season": "2026-27",
+   "team": "Arizona",
+   "seo": "arizona",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 8,
+   "overallL": 2,
+   "nationalRank": null,
+   "netRank": 90
   },
   {
    "season": "2026-27",
@@ -22610,17 +22621,6 @@
    "overallL": 2,
    "nationalRank": null,
    "netRank": 43
-  },
-  {
-   "season": "2026-27",
-   "team": "Arizona",
-   "seo": "arizona",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 7,
-   "overallL": 2,
-   "nationalRank": null,
-   "netRank": 90
   },
   {
    "season": "2026-27",
@@ -25109,6 +25109,15 @@
     "rating": 0.7656
    },
    {
+    "team": "Arizona",
+    "key": "arizona",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.3003,
+    "rating": 0.6848
+   },
+   {
     "team": "Texas Tech",
     "key": "texas tech",
     "confW": 0,
@@ -25125,15 +25134,6 @@
     "remaining": 17,
     "pVsAverage": 0.5668,
     "rating": 1.1884
-   },
-   {
-    "team": "Arizona",
-    "key": "arizona",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.3003,
-    "rating": 0.6848
    },
    {
     "team": "Kansas St.",
