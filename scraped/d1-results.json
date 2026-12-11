@@ -4927,6 +4927,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646015": {
+   "date": "2026-12-10",
+   "season": "2026",
+   "home": {
+    "name": "Montana St.",
+    "seo": "montana-st",
+    "score": 90,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Mont. St. Billings",
+    "seo": "mont-st-billings",
+    "score": 53,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646016": {
    "date": "2026-11-02",
    "season": "2026",
@@ -12847,6 +12869,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646911": {
+   "date": "2026-12-10",
+   "season": "2026",
+   "home": {
+    "name": "UC San Diego",
+    "seo": "uc-san-diego",
+    "score": 68,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Cal St. San Marcos",
+    "seo": "cal-st-san-marcos",
+    "score": 35,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646912": {
    "date": "2026-11-10",
    "season": "2026",
@@ -19051,6 +19095,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647672": {
+   "date": "2026-12-10",
+   "season": "2026",
+   "home": {
+    "name": "Texas",
+    "seo": "texas",
+    "score": 104,
+    "winner": true,
+    "rank": 3,
+    "inConference": false
+   },
+   "away": {
+    "name": "Arkansas St.",
+    "seo": "arkansas-st",
+    "score": 42,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647673": {
    "date": "2026-11-11",
    "season": "2026",
@@ -23292,6 +23358,28 @@
     "score": 82,
     "winner": true,
     "rank": 4,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6648309": {
+   "date": "2026-12-10",
+   "season": "2026",
+   "home": {
+    "name": "Washington",
+    "seo": "washington",
+    "score": 60,
+    "winner": true,
+    "rank": 16,
+    "inConference": false
+   },
+   "away": {
+    "name": "Southern U.",
+    "seo": "southern-u",
+    "score": 23,
+    "winner": false,
+    "rank": null,
     "inConference": false
    },
    "conferenceGame": false,
@@ -30205,6 +30293,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6649631": {
+   "date": "2026-12-10",
+   "season": "2026",
+   "home": {
+    "name": "Evansville",
+    "seo": "evansville",
+    "score": 56,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "UT Martin",
+    "seo": "ut-martin",
+    "score": 64,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6649647": {
    "date": "2026-11-02",
    "season": "2026",
@@ -34203,6 +34313,28 @@
     "seo": "depaul",
     "score": 78,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6650822": {
+   "date": "2026-12-10",
+   "season": "2026",
+   "home": {
+    "name": "Marquette",
+    "seo": "marquette",
+    "score": 67,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Villanova",
+    "seo": "villanova",
+    "score": 72,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
@@ -39731,6 +39863,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6660672": {
+   "date": "2026-12-10",
+   "season": "2026",
+   "home": {
+    "name": "Gonzaga",
+    "seo": "gonzaga",
+    "score": 74,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "LMU (CA)",
+    "seo": "loyola-marymount",
+    "score": 50,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6660715": {
    "date": "2026-11-07",
    "season": "2026",
@@ -41484,6 +41638,28 @@
     "name": "CSUN",
     "seo": "cal-st-northridge",
     "score": 50,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6661659": {
+   "date": "2026-12-10",
+   "season": "2026",
+   "home": {
+    "name": "CSUN",
+    "seo": "cal-st-northridge",
+    "score": 111,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Westcliff",
+    "seo": "westcliff",
+    "score": 59,
     "winner": false,
     "rank": null,
     "inConference": false
