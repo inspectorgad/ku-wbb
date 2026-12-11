@@ -205,7 +205,8 @@
   "2026-12-07": true,
   "2026-12-08": true,
   "2026-12-09": true,
-  "2026-12-10": true
+  "2026-12-10": true,
+  "2026-12-11": true
  },
  "games": {
   "6515413": {
@@ -532,10 +533,10 @@
   },
   "6647857": {
    "date": "2026-12-10",
-   "final": false,
+   "final": true,
    "home": "Kansas",
    "away": "North Dakota St.",
-   "boxscored": false
+   "boxscored": true
   }
  },
  "big12Games": {
@@ -11077,6 +11078,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647857": {
+   "date": "2026-12-10",
+   "season": "2026",
+   "home": {
+    "name": "Kansas",
+    "seo": "kansas",
+    "score": 70,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "North Dakota St.",
+    "seo": "north-dakota-st",
+    "score": 56,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647988": {
    "date": "2026-11-03",
    "season": "2026",
@@ -12566,6 +12589,28 @@
     "name": "Gonzaga",
     "seo": "gonzaga",
     "score": 54,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6652201": {
+   "date": "2026-12-10",
+   "season": "2026",
+   "home": {
+    "name": "TCU",
+    "seo": "tcu",
+    "score": 65,
+    "winner": true,
+    "rank": 12,
+    "inConference": true
+   },
+   "away": {
+    "name": "UTSA",
+    "seo": "utsa",
+    "score": 48,
     "winner": false,
     "rank": null,
     "inConference": false
