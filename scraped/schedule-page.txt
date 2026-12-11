@@ -58,6 +58,7 @@ Sun. 12/13/26
 Women's Basketball
 vs Northwestern
 Audio
+Video
 Stats
 Upcoming Event: Women's Basketball versus Lindenwood on December 16, 2026 at 6:30 p.m. CT
 Wed. 12/16/26
@@ -66,6 +67,7 @@ Wed. 12/16/26
 Women's Basketball
 vs Lindenwood
 Audio
+Video
 Stats
 Upcoming Event: Women's Basketball versus Oklahoma State on December 20, 2026 at 2 p.m. CT
 Sun. 12/20/26
@@ -74,6 +76,7 @@ Sun. 12/20/26
 Women's Basketball
 vs Oklahoma State
 Audio
+Video
 Stats
 Upcoming Event: Women's Basketball at West Virginia on December 30, 2026 at 6 p.m. CT
 Wed. 12/30/26
@@ -82,6 +85,7 @@ Wed. 12/30/26
 Women's Basketball
 at West Virginia
 Audio
+Video
 Stats
 Upcoming Event: Women's Basketball at Cincinnati on January 2, 2027 at 5:30 p.m. CT
 Sat. 01/02/27
@@ -119,16 +123,16 @@ Lawrence, Kan.
 
 2 p.m. CT
 
-2
+1
 days
 days
-2
+21
 hrs
 hours
-54
+40
 mins
 minutes
-25
+34
 secs
 seconds
 Add To Calendar
@@ -450,6 +454,7 @@ Dec 13
 2 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
@@ -468,10 +473,12 @@ Dec 16
 6:30 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
 Explore Lawrence
+Skip Ad
 vs
 Oklahoma State
 
@@ -486,6 +493,7 @@ Dec 20
 2 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
@@ -504,6 +512,7 @@ Dec 30
 6 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
