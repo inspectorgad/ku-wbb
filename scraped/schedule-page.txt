@@ -124,10 +124,10 @@ days
 17
 hrs
 hours
-25
+8
 mins
 minutes
-57
+4
 secs
 seconds
 Add To Calendar
@@ -471,7 +471,6 @@ Listen
 Live Stats
 History
 Explore Lawrence
-Skip Ad
 vs
 Oklahoma State
 
@@ -647,7 +646,6 @@ Listen
 Live Stats
 History
 Explore Lawrence
-Skip Ad
 vs
 Kansas State
 
