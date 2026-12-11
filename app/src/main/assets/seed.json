@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-11T17:05:35Z",
+ "generatedAt": "2026-12-11T22:19:25Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -23036,17 +23036,6 @@
   },
   {
    "season": "2026-27",
-   "team": "Houston",
-   "seo": "houston",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 9,
-   "overallL": 2,
-   "nationalRank": null,
-   "netRank": 82
-  },
-  {
-   "season": "2026-27",
    "team": "Arizona",
    "seo": "arizona",
    "confW": 0,
@@ -23099,6 +23088,17 @@
    "overallL": 3,
    "nationalRank": null,
    "netRank": 157
+  },
+  {
+   "season": "2026-27",
+   "team": "Houston",
+   "seo": "houston",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 9,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 82
   },
   {
    "season": "2026-27",
@@ -25548,15 +25548,6 @@
     "rating": 1.1884
    },
    {
-    "team": "Houston",
-    "key": "houston",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.3341,
-    "rating": 0.7564
-   },
-   {
     "team": "Arizona",
     "key": "arizona",
     "confW": 0,
@@ -25600,6 +25591,15 @@
     "remaining": 17,
     "pVsAverage": 0.1213,
     "rating": 0.1734
+   },
+   {
+    "team": "Houston",
+    "key": "houston",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.3341,
+    "rating": 0.7564
    },
    {
     "team": "Oklahoma St.",
