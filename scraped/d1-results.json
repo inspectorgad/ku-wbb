@@ -40,7 +40,8 @@
   "2026-12-08": true,
   "2026-12-09": true,
   "2026-12-10": true,
-  "2026-12-11": true
+  "2026-12-11": true,
+  "2026-12-12": true
  },
  "games": {
   "6645408": {
@@ -967,6 +968,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6645510": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "Stonehill",
+    "seo": "stonehill",
+    "score": 87,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Framingham St.",
+    "seo": "framingham-st",
+    "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6645529": {
    "date": "2026-11-02",
    "season": "2026",
@@ -1202,6 +1225,28 @@
     "name": "Coppin St.",
     "seo": "coppin-st",
     "score": 63,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6645540": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "Coppin St.",
+    "seo": "coppin-st",
+    "score": 70,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Monmouth",
+    "seo": "monmouth",
+    "score": 75,
     "winner": true,
     "rank": null,
     "inConference": false
@@ -15311,6 +15356,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647200": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "Maryland",
+    "seo": "maryland",
+    "score": 51,
+    "winner": false,
+    "rank": 16,
+    "inConference": false
+   },
+   "away": {
+    "name": "Michigan",
+    "seo": "michigan",
+    "score": 93,
+    "winner": true,
+    "rank": 2,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647201": {
    "date": "2026-11-05",
    "season": "2026",
@@ -28731,6 +28798,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6649239": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "Cleveland St.",
+    "seo": "cleveland-st",
+    "score": 44,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Mercyhurst",
+    "seo": "mercyhurst",
+    "score": 62,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6649271": {
    "date": "2026-11-06",
    "season": "2026",
@@ -29912,6 +30001,28 @@
     "name": "N.C. Central",
     "seo": "nc-central",
     "score": 41,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6649565": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "Robert Morris",
+    "seo": "robert-morris",
+    "score": 73,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Shippensburg",
+    "seo": "shippensburg",
+    "score": 17,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -33037,6 +33148,28 @@
     "seo": "am-corpus-chris",
     "score": 45,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6650465": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "Bethune-Cookman",
+    "seo": "bethune-cookman",
+    "score": 73,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "LSU New Orleans ",
+    "seo": "new-orleans",
+    "score": 49,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -41199,6 +41332,28 @@
     "seo": "st-bonaventure",
     "score": 60,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6660965": {
+   "date": "2026-12-11",
+   "season": "2026",
+   "home": {
+    "name": "St. Bonaventure",
+    "seo": "st-bonaventure",
+    "score": 55,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Howard",
+    "seo": "howard",
+    "score": 50,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
