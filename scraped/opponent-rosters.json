@@ -1,7 +1,7 @@
 {
  "arizona st": {
   "url": "https://thesundevils.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:44:22.306Z",
+  "fetchedAt": "2026-12-12T11:30:23.314Z",
   "parserVersion": 2,
   "players": [
    {
@@ -125,7 +125,7 @@
  },
  "arizona": {
   "url": "https://arizonawildcats.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:44:31.501Z",
+  "fetchedAt": "2026-12-12T11:30:32.978Z",
   "parserVersion": 2,
   "players": [
    {
@@ -249,7 +249,7 @@
  },
  "baylor": {
   "url": "https://baylorbears.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:44:40.969Z",
+  "fetchedAt": "2026-12-12T11:30:42.529Z",
   "parserVersion": 2,
   "players": [
    {
@@ -364,7 +364,7 @@
  },
  "byu": {
   "url": "https://byucougars.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:44:50.442Z",
+  "fetchedAt": "2026-12-12T11:30:52.080Z",
   "parserVersion": 2,
   "players": [
    {
@@ -443,7 +443,7 @@
  },
  "cincinnati": {
   "url": "https://gobearcats.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:44:59.669Z",
+  "fetchedAt": "2026-12-12T11:31:01.459Z",
   "parserVersion": 2,
   "players": [
    {
@@ -576,7 +576,7 @@
  },
  "colorado": {
   "url": "https://cubuffs.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:45:08.789Z",
+  "fetchedAt": "2026-12-12T11:31:11.970Z",
   "parserVersion": 2,
   "players": [
    {
@@ -709,7 +709,7 @@
  },
  "houston": {
   "url": "https://uhcougars.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:45:17.998Z",
+  "fetchedAt": "2026-12-12T11:31:21.357Z",
   "parserVersion": 2,
   "players": [
    {
@@ -833,7 +833,7 @@
  },
  "iowa st": {
   "url": "https://cyclones.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:45:27.072Z",
+  "fetchedAt": "2026-12-12T11:31:31.042Z",
   "parserVersion": 2,
   "players": [
    {
@@ -957,7 +957,7 @@
  },
  "kansas st": {
   "url": "https://kstatesports.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:45:36.260Z",
+  "fetchedAt": "2026-12-12T11:31:40.826Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1072,7 +1072,7 @@
  },
  "oklahoma st": {
   "url": "https://okstate.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:45:45.682Z",
+  "fetchedAt": "2026-12-12T11:31:50.356Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1187,7 +1187,7 @@
  },
  "south dakota st": {
   "url": "https://gojacks.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:45:54.733Z",
+  "fetchedAt": "2026-12-12T11:31:59.945Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1311,7 +1311,7 @@
  },
  "tcu": {
   "url": "https://gofrogs.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:46:03.854Z",
+  "fetchedAt": "2026-12-12T11:32:09.508Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1426,7 +1426,7 @@
  },
  "texas tech": {
   "url": "https://texastech.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:46:12.774Z",
+  "fetchedAt": "2026-12-12T11:32:19.182Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1568,7 +1568,7 @@
  },
  "ucf": {
   "url": "https://ucfknights.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:46:22.361Z",
+  "fetchedAt": "2026-12-12T11:32:28.699Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1692,7 +1692,7 @@
  },
  "utah": {
   "url": "https://utahutes.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:46:31.496Z",
+  "fetchedAt": "2026-12-12T11:32:38.467Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1816,7 +1816,7 @@
  },
  "west virginia": {
   "url": "https://wvusports.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-05T09:46:40.764Z",
+  "fetchedAt": "2026-12-12T11:32:48.069Z",
   "parserVersion": 2,
   "players": [
    {
