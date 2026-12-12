@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-12T16:02:21Z",
+ "generatedAt": "2026-12-12T20:59:53Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -23102,17 +23102,6 @@
   },
   {
    "season": "2026-27",
-   "team": "Oklahoma St.",
-   "seo": "oklahoma-st",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 9,
-   "overallL": 3,
-   "nationalRank": null,
-   "netRank": 27
-  },
-  {
-   "season": "2026-27",
    "team": "Kansas",
    "seo": "kansas",
    "confW": 0,
@@ -23124,11 +23113,22 @@
   },
   {
    "season": "2026-27",
+   "team": "Oklahoma St.",
+   "seo": "oklahoma-st",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 9,
+   "overallL": 4,
+   "nationalRank": null,
+   "netRank": 27
+  },
+  {
+   "season": "2026-27",
    "team": "Cincinnati",
    "seo": "cincinnati",
    "confW": 0,
    "confL": 0,
-   "overallW": 7,
+   "overallW": 8,
    "overallL": 4,
    "nationalRank": null,
    "netRank": 154
