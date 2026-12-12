@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-11T22:19:25Z",
+ "generatedAt": "2026-12-12T11:32:48Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -23396,7 +23396,7 @@
  "opponentRosters": [
   {
    "team": "arizona",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Arynn Finley",
@@ -23519,7 +23519,7 @@
   },
   {
    "team": "arizona st",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Madison Morson",
@@ -23642,7 +23642,7 @@
   },
   {
    "team": "baylor",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Taliah Scott",
@@ -23756,7 +23756,7 @@
   },
   {
    "team": "byu",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Sydney Benally",
@@ -23834,7 +23834,7 @@
   },
   {
    "team": "cincinnati",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Yar Tong",
@@ -23966,7 +23966,7 @@
   },
   {
    "team": "colorado",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Brooke Walker",
@@ -24098,7 +24098,7 @@
   },
   {
    "team": "houston",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Esmeralda Enriquez",
@@ -24221,7 +24221,7 @@
   },
   {
    "team": "iowa st",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Sienna Harvey",
@@ -24344,7 +24344,7 @@
   },
   {
    "team": "kansas st",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Brandie Harrod",
@@ -24458,7 +24458,7 @@
   },
   {
    "team": "oklahoma st",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "LA Sneed",
@@ -24572,7 +24572,7 @@
   },
   {
    "team": "south dakota st",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Audrey Shindelar",
@@ -24695,7 +24695,7 @@
   },
   {
    "team": "tcu",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Camille Williams",
@@ -24809,7 +24809,7 @@
   },
   {
    "team": "texas tech",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Milania Jordan",
@@ -24950,7 +24950,7 @@
   },
   {
    "team": "ucf",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Key Roseby",
@@ -25073,7 +25073,7 @@
   },
   {
    "team": "utah",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Lena Girardi",
@@ -25196,7 +25196,7 @@
   },
   {
    "team": "west virginia",
-   "fetchedAt": "2026-12-05",
+   "fetchedAt": "2026-12-12",
    "players": [
     {
      "name": "Nylah Wilson",
