@@ -9811,6 +9811,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646810": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "Houston",
+    "seo": "houston",
+    "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "LSU",
+    "seo": "lsu",
+    "score": 94,
+    "winner": true,
+    "rank": 7,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646812": {
    "date": "2026-11-27",
    "season": "2026",
@@ -11916,6 +11938,28 @@
     "name": "Loyola Chicago",
     "seo": "loyola-chicago",
     "score": 50,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6648855": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "Iowa St.",
+    "seo": "iowa-st",
+    "score": 81,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Chicago St.",
+    "seo": "chicago-st",
+    "score": 58,
     "winner": false,
     "rank": null,
     "inConference": false
