@@ -542,10 +542,10 @@
   },
   "6647858": {
    "date": "2026-12-13",
-   "final": false,
+   "final": true,
    "home": "Kansas",
    "away": "Northwestern",
-   "boxscored": false
+   "boxscored": true
   }
  },
  "big12Games": {
@@ -10317,6 +10317,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647068": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "TCU",
+    "seo": "tcu",
+    "score": 66,
+    "winner": true,
+    "rank": 12,
+    "inConference": true
+   },
+   "away": {
+    "name": "Penn St.",
+    "seo": "penn-st",
+    "score": 43,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647118": {
    "date": "2026-11-24",
    "season": "2026",
@@ -11213,6 +11235,28 @@
     "seo": "north-dakota-st",
     "score": 56,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6647858": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "Kansas",
+    "seo": "kansas",
+    "score": 73,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Northwestern",
+    "seo": "northwestern",
+    "score": 75,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
@@ -12381,6 +12425,28 @@
     "winner": false,
     "rank": null,
     "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6650179": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "Mississippi St.",
+    "seo": "mississippi-st",
+    "score": 76,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Texas Tech",
+    "seo": "texas-tech",
+    "score": 62,
+    "winner": false,
+    "rank": null,
+    "inConference": true
    },
    "conferenceGame": false,
    "bracket": false

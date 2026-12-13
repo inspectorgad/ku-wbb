@@ -6,15 +6,6 @@ Scoreboard
 Coming Up
 View Calendar 
 Skip Ad
-Completed Event: Women's Basketball versus Washington State on November 26, 2026 , Win , 69, to, 58
-Final
-Nov 26
-Women's Basketball
-69
-vs Washington State
-58
-Story Recap
-Boxscore
 Completed Event: Women's Basketball versus Miami (OH) on November 27, 2026 , Win , 75, to, 63
 Final
 Nov 27
@@ -51,15 +42,14 @@ vs North Dakota State
 56
 Story Recap
 Boxscore
-Upcoming Event: Women's Basketball versus Northwestern on December 13, 2026 at 2 p.m. CT
-Live
+Completed Event: Women's Basketball versus Northwestern on December 13, 2026 , Loss , 73, to, 75
+Final
+Dec 13
 Women's Basketball
-14
+73
 vs Northwestern
-8
-Audio
-Video
-Stats
+75
+Boxscore
 Upcoming Event: Women's Basketball versus Lindenwood on December 16, 2026 at 6:30 p.m. CT
 Wed. 12/16/26
 -
@@ -93,6 +83,14 @@ Sat. 01/02/27
 5:30 p.m. CT
 Women's Basketball
 at Cincinnati
+Audio
+Stats
+Upcoming Event: Women's Basketball versus Arizona on January 6, 2027 at 6:30 p.m. CT
+Wed. 01/06/27
+-
+6:30 p.m. CT
+Women's Basketball
+vs Arizona
 Audio
 Stats
 MENU
