@@ -33200,6 +33200,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6649873": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "Hawaii",
+    "seo": "hawaii",
+    "score": 101,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Chaminade",
+    "seo": "chaminade",
+    "score": 50,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6649901": {
    "date": "2026-11-04",
    "season": "2026",
@@ -41971,6 +41993,28 @@
     "name": "Kansas City",
     "seo": "umkc",
     "score": 59,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6652057": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "Arizona St.",
+    "seo": "arizona-st",
+    "score": 69,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Colorado St.",
+    "seo": "colorado-st",
+    "score": 57,
     "winner": false,
     "rank": null,
     "inConference": false

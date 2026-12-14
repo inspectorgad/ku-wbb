@@ -12848,6 +12848,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6652057": {
+   "date": "2026-12-13",
+   "season": "2026",
+   "home": {
+    "name": "Arizona St.",
+    "seo": "arizona-st",
+    "score": 69,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Colorado St.",
+    "seo": "colorado-st",
+    "score": 57,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6652121": {
    "date": "2026-11-05",
    "season": "2026",
