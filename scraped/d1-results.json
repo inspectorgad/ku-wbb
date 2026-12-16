@@ -25700,6 +25700,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6648327": {
+   "date": "2026-12-15",
+   "season": "2026",
+   "home": {
+    "name": "Saint Mary's (CA)",
+    "seo": "st-marys-ca",
+    "score": 82,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "San Fran. St.",
+    "seo": "san-fran-st",
+    "score": 43,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6648355": {
    "date": "2026-12-06",
    "season": "2026",
@@ -34845,6 +34867,28 @@
     "name": "Western Ore.",
     "seo": "western-ore",
     "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6650083": {
+   "date": "2026-12-15",
+   "season": "2026",
+   "home": {
+    "name": "Portland St.",
+    "seo": "portland-st",
+    "score": 83,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Willamette",
+    "seo": "willamette",
+    "score": 44,
     "winner": false,
     "rank": null,
     "inConference": false
