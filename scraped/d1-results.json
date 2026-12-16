@@ -3876,6 +3876,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6645840": {
+   "date": "2026-12-16",
+   "season": "2026",
+   "home": {
+    "name": "Marshall",
+    "seo": "marshall",
+    "score": 70,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "App State",
+    "seo": "appalachian-st",
+    "score": 59,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6645858": {
    "date": "2026-11-06",
    "season": "2026",
@@ -15932,6 +15954,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647147": {
+   "date": "2026-12-16",
+   "season": "2026",
+   "home": {
+    "name": "Gardner-Webb",
+    "seo": "gardner-webb",
+    "score": 34,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Tennessee Tech",
+    "seo": "tennessee-tech",
+    "score": 69,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647151": {
    "date": "2026-11-26",
    "season": "2026",
@@ -20838,6 +20882,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647674": {
+   "date": "2026-12-16",
+   "season": "2026",
+   "home": {
+    "name": "Texas",
+    "seo": "texas",
+    "score": 99,
+    "winner": true,
+    "rank": 3,
+    "inConference": false
+   },
+   "away": {
+    "name": "Little Rock",
+    "seo": "ualr",
+    "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647715": {
    "date": "2026-11-03",
    "season": "2026",
@@ -22767,6 +22833,28 @@
     "name": "Kennesaw St.",
     "seo": "kennesaw-st",
     "score": 43,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6647937": {
+   "date": "2026-12-16",
+   "season": "2026",
+   "home": {
+    "name": "USC Upstate",
+    "seo": "usc-upstate",
+    "score": 67,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Kennesaw St.",
+    "seo": "kennesaw-st",
+    "score": 56,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -31068,6 +31156,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6649114": {
+   "date": "2026-12-16",
+   "season": "2026",
+   "home": {
+    "name": "Texas Tech",
+    "seo": "texas-tech",
+    "score": 87,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "North Florida",
+    "seo": "north-florida",
+    "score": 62,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6649118": {
    "date": "2026-11-02",
    "season": "2026",
@@ -38988,6 +39098,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651106": {
+   "date": "2026-12-16",
+   "season": "2026",
+   "home": {
+    "name": "Loyola Chicago",
+    "seo": "loyola-chicago",
+    "score": 48,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Northwestern",
+    "seo": "northwestern",
+    "score": 61,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651146": {
    "date": "2026-11-02",
    "season": "2026",
@@ -40698,6 +40830,28 @@
     "seo": "appalachian-st",
     "score": 71,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6651571": {
+   "date": "2026-12-16",
+   "season": "2026",
+   "home": {
+    "name": "Charlotte",
+    "seo": "charlotte",
+    "score": 63,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Winthrop",
+    "seo": "winthrop",
+    "score": 34,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -47606,6 +47760,28 @@
     "seo": "colorado-st",
     "score": 71,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6665474": {
+   "date": "2026-12-16",
+   "season": "2026",
+   "home": {
+    "name": "Grambling",
+    "seo": "grambling",
+    "score": 83,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Ark. Baptist",
+    "seo": "ark-baptist",
+    "score": 48,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
