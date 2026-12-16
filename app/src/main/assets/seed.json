@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-16T01:29:38Z",
+ "generatedAt": "2026-12-16T04:31:50Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -23482,7 +23482,7 @@
    "seo": "west-virginia",
    "confW": 0,
    "confL": 0,
-   "overallW": 10,
+   "overallW": 11,
    "overallL": 1,
    "nationalRank": 23,
    "netRank": 28
@@ -23537,10 +23537,21 @@
    "seo": "ucf",
    "confW": 0,
    "confL": 0,
-   "overallW": 10,
+   "overallW": 11,
    "overallL": 3,
    "nationalRank": null,
    "netRank": 154
+  },
+  {
+   "season": "2026-27",
+   "team": "Utah",
+   "seo": "utah",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 9,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 53
   },
   {
    "season": "2026-27",
@@ -23555,17 +23566,6 @@
   },
   {
    "season": "2026-27",
-   "team": "Utah",
-   "seo": "utah",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 8,
-   "overallL": 3,
-   "nationalRank": null,
-   "netRank": 53
-  },
-  {
-   "season": "2026-27",
    "team": "Oklahoma St.",
    "seo": "oklahoma-st",
    "confW": 0,
@@ -23577,6 +23577,17 @@
   },
   {
    "season": "2026-27",
+   "team": "Cincinnati",
+   "seo": "cincinnati",
+   "confW": 0,
+   "confL": 0,
+   "overallW": 9,
+   "overallL": 4,
+   "nationalRank": null,
+   "netRank": 135
+  },
+  {
+   "season": "2026-27",
    "team": "Houston",
    "seo": "houston",
    "confW": 0,
@@ -23585,17 +23596,6 @@
    "overallL": 4,
    "nationalRank": null,
    "netRank": 94
-  },
-  {
-   "season": "2026-27",
-   "team": "Cincinnati",
-   "seo": "cincinnati",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 8,
-   "overallL": 4,
-   "nationalRank": null,
-   "netRank": 135
   },
   {
    "season": "2026-27",
@@ -26042,15 +26042,6 @@
     "rating": 0.1944
    },
    {
-    "team": "Texas Tech",
-    "key": "texas tech",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.414,
-    "rating": 0.8921
-   },
-   {
     "team": "Utah",
     "key": "utah",
     "confW": 0,
@@ -26058,6 +26049,15 @@
     "remaining": 17,
     "pVsAverage": 0.5053,
     "rating": 1.0587
+   },
+   {
+    "team": "Texas Tech",
+    "key": "texas tech",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.414,
+    "rating": 0.8921
    },
    {
     "team": "Oklahoma St.",
@@ -26069,15 +26069,6 @@
     "rating": 1.4718
    },
    {
-    "team": "Houston",
-    "key": "houston",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.2926,
-    "rating": 0.6503
-   },
-   {
     "team": "Cincinnati",
     "key": "cincinnati",
     "confW": 0,
@@ -26085,6 +26076,15 @@
     "remaining": 17,
     "pVsAverage": 0.1692,
     "rating": 0.3302
+   },
+   {
+    "team": "Houston",
+    "key": "houston",
+    "confW": 0,
+    "confL": 0,
+    "remaining": 17,
+    "pVsAverage": 0.2926,
+    "rating": 0.6503
    }
   ],
   "unrated": [
