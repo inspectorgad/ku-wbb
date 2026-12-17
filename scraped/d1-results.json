@@ -2161,6 +2161,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6645650": {
+   "date": "2026-12-16",
+   "season": "2026",
+   "home": {
+    "name": "Louisiana Tech",
+    "seo": "louisiana-tech",
+    "score": 80,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Louisiana",
+    "seo": "la-lafayette",
+    "score": 51,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6645669": {
    "date": "2026-11-27",
    "season": "2026",

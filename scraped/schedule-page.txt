@@ -126,10 +126,10 @@ days
 17
 hrs
 hours
-30
+22
 mins
 minutes
-50
+48
 secs
 seconds
 Add To Calendar
@@ -654,7 +654,6 @@ Listen
 Live Stats
 History
 Explore Lawrence
-Skip Ad
 vs
 Kansas State
 
