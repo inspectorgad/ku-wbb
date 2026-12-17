@@ -6,15 +6,6 @@ Scoreboard
 Coming Up
 View Calendar 
 Skip Ad
-Completed Event: Women's Basketball versus Miami (OH) on November 27, 2026 , Win , 75, to, 63
-Final
-Nov 27
-Women's Basketball
-75
-vs Miami (OH)
-63
-Story Recap
-Boxscore
 Completed Event: Women's Basketball versus Missouri State on December 3, 2026 , Win , 57, to, 49
 Final
 Dec 3
@@ -51,15 +42,14 @@ vs Northwestern
 75
 Story Recap
 Boxscore
-Upcoming Event: Women's Basketball versus Lindenwood on December 16, 2026 at 6:30 p.m. CT
-Live
+Completed Event: Women's Basketball versus Lindenwood on December 16, 2026 , Win , 79, to, 49
+Final
+Dec 16
 Women's Basketball
-63
+79
 vs Lindenwood
-35
-Audio
-Video
-Stats
+49
+Boxscore
 Upcoming Event: Women's Basketball versus Oklahoma State on December 20, 2026 at 2 p.m. CT
 Sun. 12/20/26
 -
@@ -94,6 +84,14 @@ Women's Basketball
 vs Arizona
 Audio
 Stats
+Upcoming Event: Women's Basketball versus Baylor on January 9, 2027 at 7:30 p.m. CT
+Sat. 01/09/27
+-
+7:30 p.m. CT
+Women's Basketball
+vs Baylor
+Audio
+Stats
 MENU
 Toggle Navigation
 , Opens in new window
@@ -125,13 +123,13 @@ Lawrence, Kan.
 3
 days
 days
-18
+17
 hrs
 hours
-4
+30
 mins
 minutes
-25
+50
 secs
 seconds
 Add To Calendar
@@ -144,11 +142,11 @@ List View
 Table View not selected
 Overall
 Wins
-8
+9
 Losses
 4
 Overall Percentage
-.667
+.692
 Conf
 Wins
 0
@@ -157,10 +155,10 @@ Losses
 Conference Percentage
 .000
 Streak
-L1
+W1
 Home
 Wins
-6
+7
 Losses
 1
 Away
@@ -467,16 +465,15 @@ Lawrence, Kan.
 
 TV: ESPN+
 
-Dec 16
-(Wed)
+W, 79-49
 
+Dec 16(Wed)
 6:30 p.m. CT
 
 Game Center
-Watch
-Listen
-Live Stats
-Preview
+Box Score
+Box Score (PDF)
+History
 Explore Lawrence
 Game Info
 Skip Ad
