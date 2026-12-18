@@ -2800,6 +2800,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6645718": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "Northwestern",
+    "seo": "northwestern",
+    "score": 76,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "George Washington",
+    "seo": "george-washington",
+    "score": 65,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6645720": {
    "date": "2026-11-02",
    "season": "2026",
@@ -33688,6 +33710,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6649491": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "FIU",
+    "seo": "fiu",
+    "score": 77,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Morgan St.",
+    "seo": "morgan-st",
+    "score": 51,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6649509": {
    "date": "2026-11-02",
    "season": "2026",
@@ -35529,6 +35573,28 @@
     "name": "Tarleton St.",
     "seo": "tarleton-st",
     "score": 70,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6649953": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "Dallas Christian",
+    "seo": "dallas-christian",
+    "score": 38,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Tarleton St.",
+    "seo": "tarleton-st",
+    "score": 107,
     "winner": true,
     "rank": null,
     "inConference": false
@@ -49170,6 +49236,28 @@
     "seo": "piedmont-intl",
     "score": 55,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6664147": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "Hampton",
+    "seo": "hampton",
+    "score": 67,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "N.C. Central",
+    "seo": "nc-central",
+    "score": 72,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
