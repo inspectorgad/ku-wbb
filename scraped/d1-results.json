@@ -37758,6 +37758,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650522": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "Eastern Wash.",
+    "seo": "eastern-wash",
+    "score": 76,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Chicago St.",
+    "seo": "chicago-st",
+    "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650544": {
    "date": "2026-11-02",
    "season": "2026",
