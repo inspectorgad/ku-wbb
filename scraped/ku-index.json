@@ -10681,6 +10681,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647751": {
+   "date": "2026-12-17",
+   "season": "2026",
+   "home": {
+    "name": "Stanford",
+    "seo": "stanford",
+    "score": 53,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Arizona St.",
+    "seo": "arizona-st",
+    "score": 74,
+    "winner": true,
+    "rank": 25,
+    "inConference": true
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647753": {
    "date": "2026-11-05",
    "season": "2026",
