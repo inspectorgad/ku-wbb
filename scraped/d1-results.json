@@ -17166,6 +17166,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647204": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "Maryland",
+    "seo": "maryland",
+    "score": 83,
+    "winner": true,
+    "rank": 19,
+    "inConference": false
+   },
+   "away": {
+    "name": "UMBC",
+    "seo": "umbc",
+    "score": 54,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647205": {
    "date": "2026-11-09",
    "season": "2026",
@@ -18743,6 +18765,28 @@
     "name": "Central Baptist",
     "seo": "central-baptist",
     "score": 12,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6647369": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "Penn",
+    "seo": "penn",
+    "score": 73,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "William & Mary",
+    "seo": "william-mary",
+    "score": 57,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -38126,6 +38170,28 @@
     "seo": "unlv",
     "score": 73,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6650586": {
+   "date": "2026-12-18",
+   "season": "2026",
+   "home": {
+    "name": "Syracuse",
+    "seo": "syracuse",
+    "score": 71,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Bucknell",
+    "seo": "bucknell",
+    "score": 55,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
