@@ -1,7 +1,7 @@
 {
  "arizona st": {
   "url": "https://thesundevils.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:30:23.314Z",
+  "fetchedAt": "2026-12-19T15:09:24.356Z",
   "parserVersion": 2,
   "players": [
    {
@@ -125,7 +125,7 @@
  },
  "arizona": {
   "url": "https://arizonawildcats.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:30:32.978Z",
+  "fetchedAt": "2026-12-19T15:09:33.914Z",
   "parserVersion": 2,
   "players": [
    {
@@ -249,7 +249,7 @@
  },
  "baylor": {
   "url": "https://baylorbears.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:30:42.529Z",
+  "fetchedAt": "2026-12-19T15:09:43.342Z",
   "parserVersion": 2,
   "players": [
    {
@@ -364,7 +364,7 @@
  },
  "byu": {
   "url": "https://byucougars.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:30:52.080Z",
+  "fetchedAt": "2026-12-19T15:09:53.180Z",
   "parserVersion": 2,
   "players": [
    {
@@ -438,12 +438,21 @@
     "academicYear": "",
     "hometown": "",
     "lastSchool": ""
+   },
+   {
+    "name": "Sarah Bartholomew",
+    "jerseyNumber": "45",
+    "position": "FORWARD",
+    "height": "6-3",
+    "academicYear": "",
+    "hometown": "",
+    "lastSchool": ""
    }
   ]
  },
  "cincinnati": {
   "url": "https://gobearcats.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:31:01.459Z",
+  "fetchedAt": "2026-12-19T15:10:02.407Z",
   "parserVersion": 2,
   "players": [
    {
@@ -576,7 +585,7 @@
  },
  "colorado": {
   "url": "https://cubuffs.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:31:11.970Z",
+  "fetchedAt": "2026-12-19T15:10:13.018Z",
   "parserVersion": 2,
   "players": [
    {
@@ -709,7 +718,7 @@
  },
  "houston": {
   "url": "https://uhcougars.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:31:21.357Z",
+  "fetchedAt": "2026-12-19T15:10:22.513Z",
   "parserVersion": 2,
   "players": [
    {
@@ -833,7 +842,7 @@
  },
  "iowa st": {
   "url": "https://cyclones.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:31:31.042Z",
+  "fetchedAt": "2026-12-19T15:10:31.988Z",
   "parserVersion": 2,
   "players": [
    {
@@ -957,7 +966,7 @@
  },
  "kansas st": {
   "url": "https://kstatesports.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:31:40.826Z",
+  "fetchedAt": "2026-12-19T15:10:42.092Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1072,7 +1081,7 @@
  },
  "oklahoma st": {
   "url": "https://okstate.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:31:50.356Z",
+  "fetchedAt": "2026-12-19T15:10:51.832Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1139,6 +1148,15 @@
     "lastSchool": "Washburn Rural"
    },
    {
+    "name": "Isabela Quevedo",
+    "jerseyNumber": "17",
+    "position": "Forward",
+    "height": "6-3",
+    "academicYear": "Fr.",
+    "hometown": "Havana, Cuba",
+    "lastSchool": "Kutxabank Araski"
+   },
+   {
     "name": "Talexa Weeter",
     "jerseyNumber": "22",
     "position": "Guard",
@@ -1187,7 +1205,7 @@
  },
  "south dakota st": {
   "url": "https://gojacks.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:31:59.945Z",
+  "fetchedAt": "2026-12-19T15:11:01.231Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1311,7 +1329,7 @@
  },
  "tcu": {
   "url": "https://gofrogs.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:32:09.508Z",
+  "fetchedAt": "2026-12-19T15:11:11.162Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1426,7 +1444,7 @@
  },
  "texas tech": {
   "url": "https://texastech.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:32:19.182Z",
+  "fetchedAt": "2026-12-19T15:11:20.751Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1568,7 +1586,7 @@
  },
  "ucf": {
   "url": "https://ucfknights.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:32:28.699Z",
+  "fetchedAt": "2026-12-19T15:11:30.376Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1653,6 +1671,15 @@
     "lastSchool": ""
    },
    {
+    "name": "Vivian Iwuji",
+    "jerseyNumber": "16",
+    "position": "F/C",
+    "height": "6-5",
+    "academicYear": "",
+    "hometown": "",
+    "lastSchool": ""
+   },
+   {
     "name": "Mikayla Johnson",
     "jerseyNumber": "23",
     "position": "G",
@@ -1692,7 +1719,7 @@
  },
  "utah": {
   "url": "https://utahutes.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:32:38.467Z",
+  "fetchedAt": "2026-12-19T15:11:40.173Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1816,7 +1843,7 @@
  },
  "west virginia": {
   "url": "https://wvusports.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-12T11:32:48.069Z",
+  "fetchedAt": "2026-12-19T15:11:50.361Z",
   "parserVersion": 2,
   "players": [
    {
