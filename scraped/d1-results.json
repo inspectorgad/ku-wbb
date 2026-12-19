@@ -47549,6 +47549,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6661038": {
+   "date": "2026-12-19",
+   "season": "2026",
+   "home": {
+    "name": "Ball St.",
+    "seo": "ball-st",
+    "score": 84,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "San Francisco",
+    "seo": "san-francisco",
+    "score": 76,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6661266": {
    "date": "2026-11-08",
    "season": "2026",
