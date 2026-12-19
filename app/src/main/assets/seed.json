@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-19T06:54:34Z",
+ "generatedAt": "2026-12-19T15:11:50Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -23559,7 +23559,7 @@
    "site": "home",
    "home": true,
    "conference": true,
-   "winProbability": 0.2829,
+   "winProbability": 0.2875,
    "ratingSource": "net"
   },
   {
@@ -23574,7 +23574,7 @@
    "site": "away",
    "home": false,
    "conference": true,
-   "winProbability": 0.1586,
+   "winProbability": 0.1628,
    "ratingSource": "poll"
   },
   {
@@ -23589,7 +23589,7 @@
    "site": "away",
    "home": false,
    "conference": true,
-   "winProbability": 0.5815,
+   "winProbability": 0.5827,
    "ratingSource": "net"
   },
   {
@@ -23604,7 +23604,7 @@
    "site": "home",
    "home": true,
    "conference": true,
-   "winProbability": 0.6342,
+   "winProbability": 0.6394,
    "ratingSource": "net"
   },
   {
@@ -23619,7 +23619,7 @@
    "site": "home",
    "home": true,
    "conference": true,
-   "winProbability": 0.3131,
+   "winProbability": 0.32,
    "ratingSource": "poll"
   },
   {
@@ -23634,7 +23634,7 @@
    "site": "away",
    "home": false,
    "conference": true,
-   "winProbability": 0.151,
+   "winProbability": 0.1539,
    "ratingSource": "net"
   },
   {
@@ -23649,7 +23649,7 @@
    "site": "away",
    "home": false,
    "conference": true,
-   "winProbability": 0.244,
+   "winProbability": 0.2482,
    "ratingSource": "net"
   },
   {
@@ -23664,7 +23664,7 @@
    "site": "home",
    "home": true,
    "conference": true,
-   "winProbability": 0.5159,
+   "winProbability": 0.5278,
    "ratingSource": "net"
   },
   {
@@ -23679,7 +23679,7 @@
    "site": "away",
    "home": false,
    "conference": true,
-   "winProbability": 0.2614,
+   "winProbability": 0.2716,
    "ratingSource": "net"
   },
   {
@@ -23694,7 +23694,7 @@
    "site": "home",
    "home": true,
    "conference": true,
-   "winProbability": 0.3326,
+   "winProbability": 0.34,
    "ratingSource": "poll"
   },
   {
@@ -23709,7 +23709,7 @@
    "site": "home",
    "home": true,
    "conference": true,
-   "winProbability": 0.5348,
+   "winProbability": 0.5404,
    "ratingSource": "net"
   },
   {
@@ -23724,7 +23724,7 @@
    "site": "away",
    "home": false,
    "conference": true,
-   "winProbability": 0.2208,
+   "winProbability": 0.2246,
    "ratingSource": "net"
   },
   {
@@ -23739,7 +23739,7 @@
    "site": "home",
    "home": true,
    "conference": true,
-   "winProbability": 0.1316,
+   "winProbability": 0.1339,
    "ratingSource": "poll"
   },
   {
@@ -23754,7 +23754,7 @@
    "site": "away",
    "home": false,
    "conference": true,
-   "winProbability": 0.5461,
+   "winProbability": 0.5562,
    "ratingSource": "net"
   },
   {
@@ -23769,7 +23769,7 @@
    "site": "home",
    "home": true,
    "conference": true,
-   "winProbability": 0.8587,
+   "winProbability": 0.8595,
    "ratingSource": "net"
   },
   {
@@ -23784,7 +23784,7 @@
    "site": "away",
    "home": false,
    "conference": true,
-   "winProbability": 0.3413,
+   "winProbability": 0.3463,
    "ratingSource": "net"
   },
   {
@@ -23799,7 +23799,7 @@
    "site": "away",
    "home": false,
    "conference": true,
-   "winProbability": 0.3244,
+   "winProbability": 0.335,
    "ratingSource": "net"
   },
   {
@@ -23814,7 +23814,7 @@
    "site": "home",
    "home": true,
    "conference": true,
-   "winProbability": 0.5706,
+   "winProbability": 0.5761,
    "ratingSource": "net"
   },
   {
@@ -24011,7 +24011,7 @@
    "overallW": 12,
    "overallL": 0,
    "nationalRank": null,
-   "netRank": 45
+   "netRank": 46
   },
   {
    "season": "2026-27",
@@ -24066,7 +24066,7 @@
    "overallW": 11,
    "overallL": 2,
    "nationalRank": null,
-   "netRank": 56
+   "netRank": 57
   },
   {
    "season": "2026-27",
@@ -24099,7 +24099,7 @@
    "overallW": 11,
    "overallL": 3,
    "nationalRank": null,
-   "netRank": 148
+   "netRank": 147
   },
   {
    "season": "2026-27",
@@ -24143,7 +24143,7 @@
    "overallW": 9,
    "overallL": 4,
    "nationalRank": null,
-   "netRank": 107
+   "netRank": 106
   },
   {
    "season": "2026-27",
@@ -24154,7 +24154,7 @@
    "overallW": 9,
    "overallL": 4,
    "nationalRank": null,
-   "netRank": 99
+   "netRank": 100
   },
   {
    "season": "2026-27",
@@ -24165,7 +24165,7 @@
    "overallW": 9,
    "overallL": 4,
    "nationalRank": null,
-   "netRank": 70
+   "netRank": 69
   }
  ],
  "polls": [
@@ -24430,7 +24430,7 @@
  "opponentRosters": [
   {
    "team": "arizona",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Arynn Finley",
@@ -24553,7 +24553,7 @@
   },
   {
    "team": "arizona st",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Madison Morson",
@@ -24676,7 +24676,7 @@
   },
   {
    "team": "baylor",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Taliah Scott",
@@ -24790,7 +24790,7 @@
   },
   {
    "team": "byu",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Sydney Benally",
@@ -24863,12 +24863,21 @@
      "academicYear": "",
      "hometown": "",
      "lastSchool": ""
+    },
+    {
+     "name": "Sarah Bartholomew",
+     "jerseyNumber": "45",
+     "position": "FORWARD",
+     "height": "6-3",
+     "academicYear": "",
+     "hometown": "",
+     "lastSchool": ""
     }
    ]
   },
   {
    "team": "cincinnati",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Yar Tong",
@@ -25000,7 +25009,7 @@
   },
   {
    "team": "colorado",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Brooke Walker",
@@ -25132,7 +25141,7 @@
   },
   {
    "team": "houston",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Esmeralda Enriquez",
@@ -25255,7 +25264,7 @@
   },
   {
    "team": "iowa st",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Sienna Harvey",
@@ -25378,7 +25387,7 @@
   },
   {
    "team": "kansas st",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Brandie Harrod",
@@ -25492,7 +25501,7 @@
   },
   {
    "team": "oklahoma st",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "LA Sneed",
@@ -25558,6 +25567,15 @@
      "lastSchool": "Washburn Rural"
     },
     {
+     "name": "Isabela Quevedo",
+     "jerseyNumber": "17",
+     "position": "Forward",
+     "height": "6-3",
+     "academicYear": "Fr.",
+     "hometown": "Havana, Cuba",
+     "lastSchool": "Kutxabank Araski"
+    },
+    {
      "name": "Talexa Weeter",
      "jerseyNumber": "22",
      "position": "Guard",
@@ -25606,7 +25624,7 @@
   },
   {
    "team": "south dakota st",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Audrey Shindelar",
@@ -25729,7 +25747,7 @@
   },
   {
    "team": "tcu",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Camille Williams",
@@ -25843,7 +25861,7 @@
   },
   {
    "team": "texas tech",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Milania Jordan",
@@ -25984,7 +26002,7 @@
   },
   {
    "team": "ucf",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Key Roseby",
@@ -26068,6 +26086,15 @@
      "lastSchool": ""
     },
     {
+     "name": "Vivian Iwuji",
+     "jerseyNumber": "16",
+     "position": "F/C",
+     "height": "6-5",
+     "academicYear": "",
+     "hometown": "",
+     "lastSchool": ""
+    },
+    {
      "name": "Mikayla Johnson",
      "jerseyNumber": "23",
      "position": "G",
@@ -26107,7 +26134,7 @@
   },
   {
    "team": "utah",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Lena Girardi",
@@ -26230,7 +26257,7 @@
   },
   {
    "team": "west virginia",
-   "fetchedAt": "2026-12-12",
+   "fetchedAt": "2026-12-19",
    "players": [
     {
      "name": "Nylah Wilson",
@@ -26353,7 +26380,7 @@
    "confL": 0,
    "overallW": 9,
    "overallL": 4,
-   "rating": 0.8717
+   "rating": 0.8819
   },
   "remaining": [
    {
@@ -26362,7 +26389,7 @@
     "site": "home",
     "conference": true,
     "key": "oklahoma st",
-    "p": 0.2829
+    "p": 0.2875
    },
    {
     "date": "2026-12-30",
@@ -26370,7 +26397,7 @@
     "site": "away",
     "conference": true,
     "key": "west virginia",
-    "p": 0.1586
+    "p": 0.1628
    },
    {
     "date": "2027-01-02",
@@ -26378,7 +26405,7 @@
     "site": "away",
     "conference": true,
     "key": "cincinnati",
-    "p": 0.5815
+    "p": 0.5827
    },
    {
     "date": "2027-01-06",
@@ -26386,7 +26413,7 @@
     "site": "home",
     "conference": true,
     "key": "arizona",
-    "p": 0.6342
+    "p": 0.6394
    },
    {
     "date": "2027-01-09",
@@ -26394,7 +26421,7 @@
     "site": "home",
     "conference": true,
     "key": "baylor",
-    "p": 0.3131
+    "p": 0.32
    },
    {
     "date": "2027-01-13",
@@ -26402,7 +26429,7 @@
     "site": "away",
     "conference": true,
     "key": "oklahoma st",
-    "p": 0.151
+    "p": 0.1539
    },
    {
     "date": "2027-01-16",
@@ -26410,7 +26437,7 @@
     "site": "away",
     "conference": true,
     "key": "utah",
-    "p": 0.244
+    "p": 0.2482
    },
    {
     "date": "2027-01-20",
@@ -26418,7 +26445,7 @@
     "site": "home",
     "conference": true,
     "key": "iowa st",
-    "p": 0.5159
+    "p": 0.5278
    },
    {
     "date": "2027-01-24",
@@ -26426,7 +26453,7 @@
     "site": "away",
     "conference": true,
     "key": "colorado",
-    "p": 0.2614
+    "p": 0.2716
    },
    {
     "date": "2027-01-27",
@@ -26434,7 +26461,7 @@
     "site": "home",
     "conference": true,
     "key": "arizona st",
-    "p": 0.3326
+    "p": 0.34
    },
    {
     "date": "2027-01-31",
@@ -26442,7 +26469,7 @@
     "site": "home",
     "conference": true,
     "key": "kansas st",
-    "p": 0.5348
+    "p": 0.5404
    },
    {
     "date": "2027-02-06",
@@ -26450,7 +26477,7 @@
     "site": "away",
     "conference": true,
     "key": "byu",
-    "p": 0.2208
+    "p": 0.2246
    },
    {
     "date": "2027-02-10",
@@ -26458,7 +26485,7 @@
     "site": "home",
     "conference": true,
     "key": "tcu",
-    "p": 0.1316
+    "p": 0.1339
    },
    {
     "date": "2027-02-13",
@@ -26466,7 +26493,7 @@
     "site": "away",
     "conference": true,
     "key": "houston",
-    "p": 0.5461
+    "p": 0.5562
    },
    {
     "date": "2027-02-16",
@@ -26474,7 +26501,7 @@
     "site": "home",
     "conference": true,
     "key": "ucf",
-    "p": 0.8587
+    "p": 0.8595
    },
    {
     "date": "2027-02-21",
@@ -26482,7 +26509,7 @@
     "site": "away",
     "conference": true,
     "key": "kansas st",
-    "p": 0.3413
+    "p": 0.3463
    },
    {
     "date": "2027-02-24",
@@ -26490,7 +26517,7 @@
     "site": "away",
     "conference": true,
     "key": "iowa st",
-    "p": 0.3244
+    "p": 0.335
    },
    {
     "date": "2027-02-28",
@@ -26498,7 +26525,7 @@
     "site": "home",
     "conference": true,
     "key": "texas tech",
-    "p": 0.5706
+    "p": 0.5761
    }
   ],
   "others": [
@@ -26508,8 +26535,8 @@
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.6554,
-    "rating": 1.3664
+    "pVsAverage": 0.6536,
+    "rating": 1.3615
    },
    {
     "team": "Colorado",
@@ -26517,8 +26544,8 @@
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.5468,
-    "rating": 1.1609
+    "pVsAverage": 0.5401,
+    "rating": 1.1474
    },
    {
     "team": "TCU",
@@ -26526,8 +26553,8 @@
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.8621,
-    "rating": 1.9039
+    "pVsAverage": 0.8627,
+    "rating": 1.9049
    },
    {
     "team": "West Virginia",
@@ -26535,8 +26562,8 @@
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.6938,
-    "rating": 1.4455
+    "pVsAverage": 0.6925,
+    "rating": 1.4415
    },
    {
     "team": "BYU",
@@ -26544,7 +26571,7 @@
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.6012,
+    "pVsAverage": 0.6018,
     "rating": 1.2614
    },
    {
@@ -26553,8 +26580,8 @@
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.6752,
-    "rating": 1.4067
+    "pVsAverage": 0.6737,
+    "rating": 1.4023
    },
    {
     "team": "Iowa St.",
@@ -26562,8 +26589,8 @@
     "confW": 0,
     "confL": 0,
     "remaining": 16,
-    "pVsAverage": 0.4707,
-    "rating": 1.0231
+    "pVsAverage": 0.465,
+    "rating": 1.0115
    },
    {
     "team": "Arizona",
@@ -26571,7 +26598,7 @@
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.3534,
+    "pVsAverage": 0.354,
     "rating": 0.8032
    },
    {
@@ -26580,7 +26607,7 @@
     "confW": 0,
     "confL": 0,
     "remaining": 16,
-    "pVsAverage": 0.4518,
+    "pVsAverage": 0.4525,
     "rating": 0.9888
    },
    {
@@ -26589,8 +26616,8 @@
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.1349,
-    "rating": 0.2368
+    "pVsAverage": 0.1371,
+    "rating": 0.2439
    },
    {
     "team": "Texas Tech",
@@ -26598,7 +26625,7 @@
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.4163,
+    "pVsAverage": 0.417,
     "rating": 0.9234
    },
    {
@@ -26607,7 +26634,7 @@
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.5695,
+    "pVsAverage": 0.5702,
     "rating": 1.2025
    },
    {
@@ -26616,7 +26643,7 @@
     "confW": 0,
     "confL": 0,
     "remaining": 16,
-    "pVsAverage": 0.706,
+    "pVsAverage": 0.7066,
     "rating": 1.4718
    },
    {
@@ -26625,8 +26652,8 @@
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.235,
-    "rating": 0.5431
+    "pVsAverage": 0.2388,
+    "rating": 0.5511
    },
    {
     "team": "Houston",
@@ -26634,8 +26661,8 @@
     "confW": 0,
     "confL": 0,
     "remaining": 17,
-    "pVsAverage": 0.262,
-    "rating": 0.6083
+    "pVsAverage": 0.259,
+    "rating": 0.6
    }
   ],
   "unrated": [
