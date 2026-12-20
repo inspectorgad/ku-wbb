@@ -6,15 +6,6 @@ Scoreboard
 Coming Up
 View Calendar 
 Skip Ad
-Completed Event: Women's Basketball versus Missouri State on December 3, 2026 , Win , 57, to, 49
-Final
-Dec 3
-Women's Basketball
-57
-vs Missouri State
-49
-Story Recap
-Boxscore
 Completed Event: Women's Basketball versus Kansas City on December 6, 2026 , Win , 86, to, 60
 Final
 Dec 6
@@ -51,15 +42,13 @@ vs Lindenwood
 49
 Story Recap
 Boxscore
-Upcoming Event: Women's Basketball versus Oklahoma State on December 20, 2026 at 2 p.m. CT
-Live
+Completed Event: Women's Basketball versus Oklahoma State on December 20, 2026 , Loss , 64, to, 83
+Final
+Dec 20
 Women's Basketball
-22
+64
 vs Oklahoma State
-35
-Audio
-Video
-Stats
+83
 Upcoming Event: Women's Basketball at West Virginia on December 30, 2026 at 6 p.m. CT
 Wed. 12/30/26
 -
@@ -93,6 +82,14 @@ Women's Basketball
 vs Baylor
 Audio
 Stats
+Upcoming Event: Women's Basketball at Oklahoma State on January 13, 2027 at 6:30 p.m. CT
+Wed. 01/13/27
+-
+6:30 p.m. CT
+Women's Basketball
+at Oklahoma State
+Audio
+Stats
 MENU
 Toggle Navigation
 , Opens in new window
@@ -124,13 +121,13 @@ Morgantown, W. Va.
 10
 days
 days
-3
+1
 hrs
 hours
-18
+45
 mins
 minutes
-6
+53
 secs
 seconds
 Add To Calendar
@@ -145,23 +142,23 @@ Overall
 Wins
 9
 Losses
-4
+5
 Overall Percentage
-.692
+.643
 Conf
 Wins
 0
 Losses
-0
+1
 Conference Percentage
 .000
 Streak
-W1
+L1
 Home
 Wins
 7
 Losses
-1
+2
 Away
 Wins
 0
@@ -487,18 +484,15 @@ Lawrence, Kan.
 
 TV: ESPN+
 
-Dec 20
-(Sun)
+L, 64-83
 
+Dec 20(Sun)
 2 p.m. CT
 
 Game Center
-Watch
-Listen
-Live Stats
-Preview
+Photos
+History
 Explore Lawrence
-Game Info
 at
 West Virginia
 
