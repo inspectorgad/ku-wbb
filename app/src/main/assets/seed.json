@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-20T00:00:05Z",
+ "generatedAt": "2026-12-20T07:01:55Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -23843,6 +23843,17 @@
    "netRank": 38
   },
   {
+   "season": "2026-27",
+   "team": "Kansas St.",
+   "seo": "kansas-st",
+   "confW": 1,
+   "confL": 0,
+   "overallW": 12,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 59
+  },
+  {
    "season": "2025-26",
    "team": "TCU",
    "seo": "tcu",
@@ -24062,22 +24073,11 @@
    "team": "Iowa St.",
    "seo": "iowa-st",
    "confW": 0,
-   "confL": 0,
-   "overallW": 11,
-   "overallL": 2,
-   "nationalRank": null,
-   "netRank": 57
-  },
-  {
-   "season": "2026-27",
-   "team": "Kansas St.",
-   "seo": "kansas-st",
-   "confW": 0,
-   "confL": 0,
+   "confL": 1,
    "overallW": 11,
    "overallL": 3,
    "nationalRank": null,
-   "netRank": 59
+   "netRank": 57
   },
   {
    "season": "2026-27",
@@ -26539,6 +26539,15 @@
     "rating": 1.2614
    },
    {
+    "team": "Kansas St.",
+    "key": "kansas st",
+    "confW": 1,
+    "confL": 0,
+    "remaining": 15,
+    "pVsAverage": 0.4525,
+    "rating": 0.9888
+   },
+   {
     "team": "Arizona St.",
     "key": "arizona st",
     "confW": 0,
@@ -26587,19 +26596,10 @@
     "team": "Iowa St.",
     "key": "iowa st",
     "confW": 0,
-    "confL": 0,
-    "remaining": 16,
+    "confL": 1,
+    "remaining": 15,
     "pVsAverage": 0.465,
     "rating": 1.0115
-   },
-   {
-    "team": "Kansas St.",
-    "key": "kansas st",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 16,
-    "pVsAverage": 0.4525,
-    "rating": 0.9888
    },
    {
     "team": "UCF",
