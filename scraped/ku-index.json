@@ -12068,6 +12068,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6648705": {
+   "date": "2026-12-19",
+   "season": "2026",
+   "home": {
+    "name": "Arizona",
+    "seo": "arizona",
+    "score": 71,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "BYU",
+    "seo": "byu",
+    "score": 74,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "conferenceGame": true,
+   "bracket": false
+  },
   "6648708": {
    "date": "2026-11-15",
    "season": "2026",
