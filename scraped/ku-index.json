@@ -214,7 +214,8 @@
   "2026-12-16": true,
   "2026-12-17": true,
   "2026-12-18": true,
-  "2026-12-19": true
+  "2026-12-19": true,
+  "2026-12-20": true
  },
  "games": {
   "6515413": {
@@ -559,6 +560,13 @@
    "home": "Kansas",
    "away": "Northwestern",
    "boxscored": true
+  },
+  "6647859": {
+   "date": "2026-12-20",
+   "final": false,
+   "home": "Kansas",
+   "away": "Oklahoma St.",
+   "boxscored": false
   }
  },
  "big12Games": {
@@ -9844,6 +9852,28 @@
     "inConference": true
    },
    "conferenceGame": false,
+   "bracket": false
+  },
+  "6646791": {
+   "date": "2026-12-19",
+   "season": "2026",
+   "home": {
+    "name": "Kansas St.",
+    "seo": "kansas-st",
+    "score": 66,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Iowa St.",
+    "seo": "iowa-st",
+    "score": 59,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "conferenceGame": true,
    "bracket": false
   },
   "6646810": {
