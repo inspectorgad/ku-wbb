@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-19T15:11:50Z",
+ "generatedAt": "2026-12-20T00:00:05Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -23832,6 +23832,17 @@
  ],
  "standings": [
   {
+   "season": "2026-27",
+   "team": "BYU",
+   "seo": "byu",
+   "confW": 1,
+   "confL": 0,
+   "overallW": 13,
+   "overallL": 2,
+   "nationalRank": null,
+   "netRank": 38
+  },
+  {
    "season": "2025-26",
    "team": "TCU",
    "seo": "tcu",
@@ -24037,17 +24048,6 @@
   },
   {
    "season": "2026-27",
-   "team": "BYU",
-   "seo": "byu",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 12,
-   "overallL": 2,
-   "nationalRank": null,
-   "netRank": 38
-  },
-  {
-   "season": "2026-27",
    "team": "Baylor",
    "seo": "baylor",
    "confW": 0,
@@ -24070,17 +24070,6 @@
   },
   {
    "season": "2026-27",
-   "team": "Arizona",
-   "seo": "arizona",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 10,
-   "overallL": 2,
-   "nationalRank": null,
-   "netRank": 77
-  },
-  {
-   "season": "2026-27",
    "team": "Kansas St.",
    "seo": "kansas-st",
    "confW": 0,
@@ -24100,6 +24089,17 @@
    "overallL": 3,
    "nationalRank": null,
    "netRank": 147
+  },
+  {
+   "season": "2026-27",
+   "team": "Arizona",
+   "seo": "arizona",
+   "confW": 0,
+   "confL": 1,
+   "overallW": 10,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 77
   },
   {
    "season": "2026-27",
@@ -26530,6 +26530,15 @@
   ],
   "others": [
    {
+    "team": "BYU",
+    "key": "byu",
+    "confW": 1,
+    "confL": 0,
+    "remaining": 16,
+    "pVsAverage": 0.6018,
+    "rating": 1.2614
+   },
+   {
     "team": "Arizona St.",
     "key": "arizona st",
     "confW": 0,
@@ -26566,15 +26575,6 @@
     "rating": 1.4415
    },
    {
-    "team": "BYU",
-    "key": "byu",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.6018,
-    "rating": 1.2614
-   },
-   {
     "team": "Baylor",
     "key": "baylor",
     "confW": 0,
@@ -26593,15 +26593,6 @@
     "rating": 1.0115
    },
    {
-    "team": "Arizona",
-    "key": "arizona",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.354,
-    "rating": 0.8032
-   },
-   {
     "team": "Kansas St.",
     "key": "kansas st",
     "confW": 0,
@@ -26618,6 +26609,15 @@
     "remaining": 17,
     "pVsAverage": 0.1371,
     "rating": 0.2439
+   },
+   {
+    "team": "Arizona",
+    "key": "arizona",
+    "confW": 0,
+    "confL": 1,
+    "remaining": 16,
+    "pVsAverage": 0.354,
+    "rating": 0.8032
    },
    {
     "team": "Texas Tech",
