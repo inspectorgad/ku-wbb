@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-21T19:24:03Z",
+ "generatedAt": "2026-12-21T23:48:01Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -24382,6 +24382,17 @@
  "standings": [
   {
    "season": "2026-27",
+   "team": "Arizona St.",
+   "seo": "arizona-st",
+   "confW": 1,
+   "confL": 0,
+   "overallW": 15,
+   "overallL": 0,
+   "nationalRank": 24,
+   "netRank": 32
+  },
+  {
+   "season": "2026-27",
    "team": "TCU",
    "seo": "tcu",
    "confW": 1,
@@ -24608,17 +24619,6 @@
   },
   {
    "season": "2026-27",
-   "team": "Arizona St.",
-   "seo": "arizona-st",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 14,
-   "overallL": 0,
-   "nationalRank": 24,
-   "netRank": 32
-  },
-  {
-   "season": "2026-27",
    "team": "Colorado",
    "seo": "colorado",
    "confW": 0,
@@ -24663,17 +24663,6 @@
   },
   {
    "season": "2026-27",
-   "team": "Utah",
-   "seo": "utah",
-   "confW": 0,
-   "confL": 0,
-   "overallW": 9,
-   "overallL": 3,
-   "nationalRank": null,
-   "netRank": 43
-  },
-  {
-   "season": "2026-27",
    "team": "UCF",
    "seo": "ucf",
    "confW": 0,
@@ -24693,6 +24682,17 @@
    "overallL": 4,
    "nationalRank": null,
    "netRank": 96
+  },
+  {
+   "season": "2026-27",
+   "team": "Utah",
+   "seo": "utah",
+   "confW": 0,
+   "confL": 1,
+   "overallW": 9,
+   "overallL": 4,
+   "nationalRank": null,
+   "netRank": 43
   },
   {
    "season": "2026-27",
@@ -27071,6 +27071,15 @@
   ],
   "others": [
    {
+    "team": "Arizona St.",
+    "key": "arizona st",
+    "confW": 1,
+    "confL": 0,
+    "remaining": 16,
+    "pVsAverage": 0.6745,
+    "rating": 1.4124
+   },
+   {
     "team": "TCU",
     "key": "tcu",
     "confW": 1,
@@ -27125,15 +27134,6 @@
     "rating": 1.5138
    },
    {
-    "team": "Arizona St.",
-    "key": "arizona st",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.6745,
-    "rating": 1.4124
-   },
-   {
     "team": "Colorado",
     "key": "colorado",
     "confW": 0,
@@ -27170,15 +27170,6 @@
     "rating": 0.7937
    },
    {
-    "team": "Utah",
-    "key": "utah",
-    "confW": 0,
-    "confL": 0,
-    "remaining": 17,
-    "pVsAverage": 0.5579,
-    "rating": 1.1884
-   },
-   {
     "team": "UCF",
     "key": "ucf",
     "confW": 0,
@@ -27195,6 +27186,15 @@
     "remaining": 17,
     "pVsAverage": 0.2697,
     "rating": 0.6334
+   },
+   {
+    "team": "Utah",
+    "key": "utah",
+    "confW": 0,
+    "confL": 1,
+    "remaining": 16,
+    "pVsAverage": 0.5579,
+    "rating": 1.1884
    },
    {
     "team": "Cincinnati",
