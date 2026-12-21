@@ -7511,6 +7511,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646146": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "Alabama",
+    "seo": "alabama",
+    "score": 89,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Coastal Carolina",
+    "seo": "coastal-caro",
+    "score": 52,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646149": {
    "date": "2026-11-08",
    "season": "2026",
@@ -9227,6 +9249,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646308": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "North Carolina",
+    "seo": "north-carolina",
+    "score": 91,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Norfolk St.",
+    "seo": "norfolk-st",
+    "score": 39,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646325": {
    "date": "2026-11-21",
    "season": "2026",
@@ -10849,6 +10893,28 @@
     "seo": "south-fla",
     "score": 75,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6646492": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "Tulsa",
+    "seo": "tulsa",
+    "score": 87,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Auburn",
+    "seo": "auburn",
+    "score": 63,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -25089,6 +25155,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647904": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "Santa Clara",
+    "seo": "santa-clara",
+    "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Montana St.",
+    "seo": "montana-st",
+    "score": 71,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647909": {
    "date": "2026-11-11",
    "season": "2026",
@@ -25989,6 +26077,28 @@
     "inConference": false
    },
    "conferenceGame": false,
+   "bracket": false
+  },
+  "6648006": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "Arizona St.",
+    "seo": "arizona-st",
+    "score": 63,
+    "winner": true,
+    "rank": 24,
+    "inConference": true
+   },
+   "away": {
+    "name": "Utah",
+    "seo": "utah",
+    "score": 56,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "conferenceGame": true,
    "bracket": false
   },
   "6648007": {
@@ -31155,6 +31265,28 @@
     "seo": "james-madison",
     "score": 71,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6648543": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "Rider",
+    "seo": "rider",
+    "score": 76,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Niagara",
+    "seo": "niagara",
+    "score": 46,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -45065,6 +45197,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651363": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "San Diego",
+    "seo": "san-diego",
+    "score": 66,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "San Jose St.",
+    "seo": "san-jose-st",
+    "score": 65,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651381": {
    "date": "2026-11-02",
    "season": "2026",
@@ -47302,6 +47456,28 @@
     "name": "Ark.-Pine Bluff",
     "seo": "ark-pine-bluff",
     "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6651830": {
+   "date": "2026-12-21",
+   "season": "2026",
+   "home": {
+    "name": "San Diego St.",
+    "seo": "san-diego-st",
+    "score": 71,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Saint Louis",
+    "seo": "saint-louis",
+    "score": 59,
     "winner": false,
     "rank": null,
     "inConference": false
