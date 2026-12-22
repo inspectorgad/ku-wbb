@@ -6764,6 +6764,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646084": {
+   "date": "2026-12-22",
+   "season": "2026",
+   "home": {
+    "name": "Florida",
+    "seo": "florida",
+    "score": 94,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Florida A&M",
+    "seo": "florida-am",
+    "score": 48,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646108": {
    "date": "2026-12-09",
    "season": "2026",
@@ -14882,6 +14904,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646814": {
+   "date": "2026-12-22",
+   "season": "2026",
+   "home": {
+    "name": "Belmont",
+    "seo": "belmont",
+    "score": 55,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Bradley",
+    "seo": "bradley",
+    "score": 58,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646833": {
    "date": "2026-11-03",
    "season": "2026",
@@ -16526,6 +16570,28 @@
     "seo": "siu-edwardsville",
     "score": 74,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6646988": {
+   "date": "2026-12-22",
+   "season": "2026",
+   "home": {
+    "name": "SIUE",
+    "seo": "siu-edwardsville",
+    "score": 90,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "St. Francis (IL)",
+    "seo": "st-francis-il",
+    "score": 44,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -27202,6 +27268,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6648104": {
+   "date": "2026-12-22",
+   "season": "2026",
+   "home": {
+    "name": "Missouri St.",
+    "seo": "missouri-st",
+    "score": 79,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Austin Peay",
+    "seo": "austin-peay",
+    "score": 52,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6648106": {
    "date": "2026-11-27",
    "season": "2026",
@@ -29924,6 +30012,28 @@
     "seo": "idaho",
     "score": 70,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6648396": {
+   "date": "2026-12-22",
+   "season": "2026",
+   "home": {
+    "name": "Denver",
+    "seo": "denver",
+    "score": 90,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Wyoming",
+    "seo": "wyoming",
+    "score": 58,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -36347,6 +36457,28 @@
     "name": "California",
     "seo": "california",
     "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6649295": {
+   "date": "2026-12-22",
+   "season": "2026",
+   "home": {
+    "name": "California",
+    "seo": "california",
+    "score": 90,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Southern Utah",
+    "seo": "southern-utah",
+    "score": 61,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -43702,6 +43834,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650930": {
+   "date": "2026-12-22",
+   "season": "2026",
+   "home": {
+    "name": "Northern Colo.",
+    "seo": "northern-colo",
+    "score": 63,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "North Texas",
+    "seo": "north-texas",
+    "score": 51,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650948": {
    "date": "2026-11-09",
    "season": "2026",
@@ -43784,6 +43938,28 @@
     "seo": "ohio",
     "score": 83,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6650956": {
+   "date": "2026-12-22",
+   "season": "2026",
+   "home": {
+    "name": "Ohio",
+    "seo": "ohio",
+    "score": 76,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Davidson",
+    "seo": "davidson",
+    "score": 73,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
