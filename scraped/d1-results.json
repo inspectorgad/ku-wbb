@@ -9207,6 +9207,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646295": {
+   "date": "2026-12-23",
+   "season": "2026",
+   "home": {
+    "name": "High Point",
+    "seo": "high-point",
+    "score": 55,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Norfolk St.",
+    "seo": "norfolk-st",
+    "score": 57,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646296": {
    "date": "2026-11-02",
    "season": "2026",
@@ -29227,6 +29249,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6648289": {
+   "date": "2026-12-23",
+   "season": "2026",
+   "home": {
+    "name": "Seton Hall",
+    "seo": "seton-hall",
+    "score": 0,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Xavier",
+    "seo": "xavier",
+    "score": 0,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6648303": {
    "date": "2026-11-02",
    "season": "2026",
@@ -48624,6 +48668,28 @@
     "name": "UMass Lowell",
     "seo": "umass-lowell",
     "score": 52,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6651854": {
+   "date": "2026-12-23",
+   "season": "2026",
+   "home": {
+    "name": "Georgetown",
+    "seo": "georgetown",
+    "score": 70,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Providence",
+    "seo": "providence",
+    "score": 58,
     "winner": false,
     "rank": null,
     "inConference": false
