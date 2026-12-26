@@ -1,7 +1,7 @@
 {
  "arizona st": {
   "url": "https://thesundevils.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:09:24.356Z",
+  "fetchedAt": "2026-12-26T15:52:47.572Z",
   "parserVersion": 2,
   "players": [
    {
@@ -125,7 +125,7 @@
  },
  "arizona": {
   "url": "https://arizonawildcats.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:09:33.914Z",
+  "fetchedAt": "2026-12-26T15:52:56.995Z",
   "parserVersion": 2,
   "players": [
    {
@@ -249,7 +249,7 @@
  },
  "baylor": {
   "url": "https://baylorbears.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:09:43.342Z",
+  "fetchedAt": "2026-12-26T15:53:06.533Z",
   "parserVersion": 2,
   "players": [
    {
@@ -364,7 +364,7 @@
  },
  "byu": {
   "url": "https://byucougars.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:09:53.180Z",
+  "fetchedAt": "2026-12-26T15:53:15.616Z",
   "parserVersion": 2,
   "players": [
    {
@@ -452,7 +452,7 @@
  },
  "cincinnati": {
   "url": "https://gobearcats.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:10:02.407Z",
+  "fetchedAt": "2026-12-26T15:53:24.755Z",
   "parserVersion": 2,
   "players": [
    {
@@ -585,7 +585,7 @@
  },
  "colorado": {
   "url": "https://cubuffs.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:10:13.018Z",
+  "fetchedAt": "2026-12-26T15:53:34.174Z",
   "parserVersion": 2,
   "players": [
    {
@@ -718,7 +718,7 @@
  },
  "houston": {
   "url": "https://uhcougars.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:10:22.513Z",
+  "fetchedAt": "2026-12-26T15:53:43.742Z",
   "parserVersion": 2,
   "players": [
    {
@@ -842,7 +842,7 @@
  },
  "iowa st": {
   "url": "https://cyclones.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:10:31.988Z",
+  "fetchedAt": "2026-12-26T15:53:53.066Z",
   "parserVersion": 2,
   "players": [
    {
@@ -966,7 +966,7 @@
  },
  "kansas st": {
   "url": "https://kstatesports.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:10:42.092Z",
+  "fetchedAt": "2026-12-26T15:54:02.571Z",
   "parserVersion": 2,
   "players": [
    {
@@ -986,6 +986,15 @@
     "academicYear": "Sr.",
     "hometown": "Waregem, Belgium",
     "lastSchool": ""
+   },
+   {
+    "name": "Maddie Vickery",
+    "jerseyNumber": "5",
+    "position": "F",
+    "height": "6-1",
+    "academicYear": "Fr.",
+    "hometown": "Topeka, Kan.",
+    "lastSchool": "Washburn Rural"
    },
    {
     "name": "Gina Garcia",
@@ -1081,7 +1090,7 @@
  },
  "oklahoma st": {
   "url": "https://okstate.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:10:51.832Z",
+  "fetchedAt": "2026-12-26T15:54:12.075Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1205,7 +1214,7 @@
  },
  "south dakota st": {
   "url": "https://gojacks.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:11:01.231Z",
+  "fetchedAt": "2026-12-26T15:54:21.439Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1329,7 +1338,7 @@
  },
  "tcu": {
   "url": "https://gofrogs.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:11:11.162Z",
+  "fetchedAt": "2026-12-26T15:54:30.740Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1444,7 +1453,7 @@
  },
  "texas tech": {
   "url": "https://texastech.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:11:20.751Z",
+  "fetchedAt": "2026-12-26T15:54:46.717Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1586,7 +1595,7 @@
  },
  "ucf": {
   "url": "https://ucfknights.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:11:30.376Z",
+  "fetchedAt": "2026-12-26T15:54:55.926Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1719,7 +1728,7 @@
  },
  "utah": {
   "url": "https://utahutes.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:11:40.173Z",
+  "fetchedAt": "2026-12-26T15:55:05.096Z",
   "parserVersion": 2,
   "players": [
    {
@@ -1843,7 +1852,7 @@
  },
  "west virginia": {
   "url": "https://wvusports.com/sports/womens-basketball/roster",
-  "fetchedAt": "2026-12-19T15:11:50.361Z",
+  "fetchedAt": "2026-12-26T15:55:14.393Z",
   "parserVersion": 2,
   "players": [
    {
