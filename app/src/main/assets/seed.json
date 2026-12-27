@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-26T15:55:14Z",
+ "generatedAt": "2026-12-27T16:34:53Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -24115,7 +24115,7 @@
    "date": "2026-12-30",
    "opponent": "West Virginia",
    "season": "2026-27",
-   "opponentRank": null,
+   "opponentRank": 23,
    "venue": "WVU Coliseum",
    "city": "Morgantown, WV",
    "tv": "ESPN+",
