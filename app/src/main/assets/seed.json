@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-27T16:34:53Z",
+ "generatedAt": "2026-12-28T14:46:30Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -24123,7 +24123,7 @@
    "site": "away",
    "home": false,
    "conference": true,
-   "winProbability": 0.1593,
+   "winProbability": 0.1596,
    "ratingSource": "poll"
   },
   {
@@ -24243,7 +24243,7 @@
    "site": "home",
    "home": true,
    "conference": true,
-   "winProbability": 0.3199,
+   "winProbability": 0.3206,
    "ratingSource": "poll"
   },
   {
@@ -24288,7 +24288,7 @@
    "site": "home",
    "home": true,
    "conference": true,
-   "winProbability": 0.1213,
+   "winProbability": 0.1214,
    "ratingSource": "poll"
   },
   {
@@ -26947,7 +26947,7 @@
     "site": "away",
     "conference": true,
     "key": "west virginia",
-    "p": 0.1593
+    "p": 0.1596
    },
    {
     "date": "2027-01-02",
@@ -27011,7 +27011,7 @@
     "site": "home",
     "conference": true,
     "key": "arizona st",
-    "p": 0.3199
+    "p": 0.3206
    },
    {
     "date": "2027-01-31",
@@ -27035,7 +27035,7 @@
     "site": "home",
     "conference": true,
     "key": "tcu",
-    "p": 0.1213
+    "p": 0.1214
    },
    {
     "date": "2027-02-13",
@@ -27085,8 +27085,8 @@
     "confW": 1,
     "confL": 0,
     "remaining": 16,
-    "pVsAverage": 0.6675,
-    "rating": 1.4025
+    "pVsAverage": 0.6669,
+    "rating": 1.4011
    },
    {
     "team": "TCU",
@@ -27094,8 +27094,8 @@
     "confW": 1,
     "confL": 0,
     "remaining": 16,
-    "pVsAverage": 0.8725,
-    "rating": 1.9562
+    "pVsAverage": 0.8724,
+    "rating": 1.9557
    },
    {
     "team": "West Virginia",
@@ -27103,8 +27103,8 @@
     "confW": 1,
     "confL": 0,
     "remaining": 16,
-    "pVsAverage": 0.692,
-    "rating": 1.4534
+    "pVsAverage": 0.6915,
+    "rating": 1.452
    },
    {
     "team": "BYU",
@@ -27112,7 +27112,7 @@
     "confW": 1,
     "confL": 0,
     "remaining": 16,
-    "pVsAverage": 0.6032,
+    "pVsAverage": 0.6033,
     "rating": 1.2769
    },
    {
@@ -27121,7 +27121,7 @@
     "confW": 1,
     "confL": 0,
     "remaining": 16,
-    "pVsAverage": 0.6819,
+    "pVsAverage": 0.682,
     "rating": 1.4322
    },
    {
@@ -27130,7 +27130,7 @@
     "confW": 1,
     "confL": 0,
     "remaining": 15,
-    "pVsAverage": 0.4773,
+    "pVsAverage": 0.4774,
     "rating": 1.0467
    },
    {
@@ -27139,7 +27139,7 @@
     "confW": 1,
     "confL": 0,
     "remaining": 16,
-    "pVsAverage": 0.41,
+    "pVsAverage": 0.4101,
     "rating": 0.9234
    },
    {
@@ -27157,7 +27157,7 @@
     "confW": 0,
     "confL": 1,
     "remaining": 16,
-    "pVsAverage": 0.4579,
+    "pVsAverage": 0.458,
     "rating": 1.0115
    },
    {
@@ -27166,7 +27166,7 @@
     "confW": 0,
     "confL": 1,
     "remaining": 15,
-    "pVsAverage": 0.4455,
+    "pVsAverage": 0.4456,
     "rating": 0.9888
    },
    {
@@ -27175,7 +27175,7 @@
     "confW": 0,
     "confL": 1,
     "remaining": 16,
-    "pVsAverage": 0.3572,
+    "pVsAverage": 0.3573,
     "rating": 0.8224
    },
    {
@@ -27193,7 +27193,7 @@
     "confW": 0,
     "confL": 1,
     "remaining": 16,
-    "pVsAverage": 0.5479,
+    "pVsAverage": 0.548,
     "rating": 1.1745
    },
    {
@@ -27202,7 +27202,7 @@
     "confW": 0,
     "confL": 1,
     "remaining": 16,
-    "pVsAverage": 0.2828,
+    "pVsAverage": 0.2829,
     "rating": 0.6675
    },
    {
@@ -27211,7 +27211,7 @@
     "confW": 0,
     "confL": 1,
     "remaining": 16,
-    "pVsAverage": 0.2752,
+    "pVsAverage": 0.2753,
     "rating": 0.6503
    }
   ],
