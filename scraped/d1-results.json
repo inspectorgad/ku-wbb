@@ -25470,6 +25470,28 @@
    "conferenceGame": true,
    "bracket": false
   },
+  "6647882": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Bowling Green",
+    "seo": "bowling-green",
+    "score": 59,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Fresno St.",
+    "seo": "fresno-st",
+    "score": 64,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647884": {
    "date": "2026-12-21",
    "season": "2026",
@@ -35737,6 +35759,28 @@
     "name": "UTEP",
     "seo": "utep",
     "score": 45,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6648992": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "West Ga.",
+    "seo": "west-ga",
+    "score": 81,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "AUM",
+    "seo": "aub-montgomery",
+    "score": 51,
     "winner": false,
     "rank": null,
     "inConference": false
