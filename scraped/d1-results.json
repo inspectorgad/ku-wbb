@@ -56,7 +56,8 @@
   "2026-12-24": true,
   "2026-12-25": true,
   "2026-12-26": true,
-  "2026-12-27": true
+  "2026-12-27": true,
+  "2026-12-28": true
  },
  "games": {
   "6645408": {
@@ -5112,6 +5113,28 @@
     "name": "Belmont",
     "seo": "belmont",
     "score": 45,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6645934": {
+   "date": "2026-12-27",
+   "season": "2026",
+   "home": {
+    "name": "LSU",
+    "seo": "lsu",
+    "score": 125,
+    "winner": true,
+    "rank": 6,
+    "inConference": false
+   },
+   "away": {
+    "name": "Alcorn",
+    "seo": "alcorn",
+    "score": 37,
     "winner": false,
     "rank": null,
     "inConference": false
@@ -14222,6 +14245,28 @@
     "score": 77,
     "winner": true,
     "rank": 20,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6646731": {
+   "date": "2026-12-27",
+   "season": "2026",
+   "home": {
+    "name": "Ole Miss",
+    "seo": "ole-miss",
+    "score": 94,
+    "winner": true,
+    "rank": 21,
+    "inConference": false
+   },
+   "away": {
+    "name": "Mississippi Val.",
+    "seo": "mississippi-val",
+    "score": 51,
+    "winner": false,
+    "rank": null,
     "inConference": false
    },
    "conferenceGame": false,
