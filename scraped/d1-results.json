@@ -45447,6 +45447,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6651064": {
+   "date": "2026-12-28",
+   "season": "2026",
+   "home": {
+    "name": "Santa Clara",
+    "seo": "santa-clara",
+    "score": 101,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Dominican (CA)",
+    "seo": "dominican-ca",
+    "score": 36,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6651066": {
    "date": "2026-11-03",
    "season": "2026",
