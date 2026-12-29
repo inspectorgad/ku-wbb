@@ -123,13 +123,13 @@ Morgantown, W. Va.
 1
 days
 days
-15
+10
 hrs
 hours
-11
+6
 mins
 minutes
-39
+7
 secs
 seconds
 Add To Calendar
