@@ -67,6 +67,7 @@ Sat. 01/02/27
 Women's Basketball
 at Cincinnati
 Audio
+Video
 Stats
 Upcoming Event: Women's Basketball versus Arizona on January 6, 2027 at 6:30 p.m. CT
 Wed. 01/06/27
@@ -75,6 +76,7 @@ Wed. 01/06/27
 Women's Basketball
 vs Arizona
 Audio
+Video
 Stats
 Upcoming Event: Women's Basketball versus Baylor on January 9, 2027 at 7:30 p.m. CT
 Sat. 01/09/27
@@ -83,6 +85,7 @@ Sat. 01/09/27
 Women's Basketball
 vs Baylor
 Audio
+Video
 Stats
 Upcoming Event: Women's Basketball at Oklahoma State on January 13, 2027 at 6:30 p.m. CT
 Wed. 01/13/27
@@ -91,6 +94,7 @@ Wed. 01/13/27
 Women's Basketball
 at Oklahoma State
 Audio
+Video
 Stats
 MENU
 Toggle Navigation
@@ -123,13 +127,13 @@ Morgantown, W. Va.
 1
 days
 days
-10
+6
 hrs
 hours
-6
+29
 mins
 minutes
-7
+6
 secs
 seconds
 Add To Calendar
@@ -515,7 +519,8 @@ Game Center
 Watch
 Listen
 Live Stats
-History
+Preview
+Game Info
 at
 Cincinnati
 
@@ -530,6 +535,7 @@ Jan 2
 5:30 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
@@ -547,6 +553,7 @@ Jan 6
 6:30 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
@@ -565,6 +572,7 @@ Jan 9
 7:30 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
@@ -583,6 +591,7 @@ Jan 13
 6:30 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
@@ -600,6 +609,7 @@ Jan 16
 6 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
@@ -617,6 +627,7 @@ Jan 20
 6:30 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
@@ -635,6 +646,7 @@ Jan 24
 2 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
@@ -652,6 +664,7 @@ Jan 27
 6:30 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
@@ -709,6 +722,7 @@ Feb 10
 8 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
@@ -762,6 +776,7 @@ Feb 21
 5 p.m. CT
 
 Game Center
+Watch
 Listen
 Live Stats
 History
@@ -821,25 +836,25 @@ Listen
 History
 Related Videos
 All Videos
+Hawk Talk with Brandon Schneider
+Tuesday, December 29
 Women's Basketball Highlights vs Lindenwood
 Wednesday, December 16
 Women's Basketball Highlights vs North Dakota State
 Thursday, December 10
-Hawk Talk with Brandon Schneider
-Wednesday, December 09
 Women's Basketball Highlights vs Missouri State
 Thursday, December 03
 All Videos
 Related News
 All News
+Jayhawks Close out 2026 at No. 23 West Virginia
+Tuesday, December 29
 Kansas Falls to Oklahoma State in Big 12 Opener
 Sunday, December 20
 Kansas to Face Oklahoma State Sunday in Big 12 Opener
 Friday, December 18
 Strong Second Half Pushes Kansas Past Lindenwood, 79-49
 Wednesday, December 16
-Jayhawks Close Out Non-Conference Play Against Lindenwood
-Tuesday, December 15
 All News
 Footer
 Home of the Kansas Jayhawks | © 2026 Kansas Athletics, Inc.
