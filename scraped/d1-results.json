@@ -33238,6 +33238,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6648585": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "Seton Hall",
+    "seo": "seton-hall",
+    "score": 55,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Creighton",
+    "seo": "creighton",
+    "score": 59,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6648596": {
    "date": "2026-12-02",
    "season": "2026",
@@ -38716,6 +38738,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6649473": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "Temple",
+    "seo": "temple",
+    "score": 65,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Charlotte",
+    "seo": "charlotte",
+    "score": 67,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6649483": {
    "date": "2026-11-15",
    "season": "2026",
@@ -42912,6 +42956,28 @@
     "seo": "penn-st-brandywine",
     "score": 34,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6650405": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "Lafayette",
+    "seo": "lafayette",
+    "score": 68,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Navy",
+    "seo": "navy",
+    "score": 78,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
