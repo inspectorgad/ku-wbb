@@ -224,7 +224,8 @@
   "2026-12-26": true,
   "2026-12-27": true,
   "2026-12-28": true,
-  "2026-12-29": true
+  "2026-12-29": true,
+  "2026-12-30": true
  },
  "games": {
   "6515413": {
@@ -576,6 +577,13 @@
    "home": "Kansas",
    "away": "Oklahoma St.",
    "boxscored": true
+  },
+  "6647860": {
+   "date": "2026-12-30",
+   "final": false,
+   "home": "West Virginia",
+   "away": "Kansas",
+   "boxscored": false
   }
  },
  "big12Games": {
