@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-30",
-  "opponent": "West Virginia",
-  "opponentRank": 23,
-  "site": "away",
-  "home": false,
-  "venue": "WVU Coliseum",
-  "city": "Morgantown, WV",
-  "time": "18:00",
-  "tv": "ESPN+",
-  "event": null
- },
- {
   "date": "2027-01-02",
   "opponent": "Cincinnati",
   "opponentRank": null,

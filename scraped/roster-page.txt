@@ -6,15 +6,6 @@ Scoreboard
 Coming Up
 View Calendar 
 Skip Ad
-Completed Event: Women's Basketball versus Kansas City on December 6, 2026 , Win , 86, to, 60
-Final
-Dec 6
-Women's Basketball
-86
-vs Kansas City
-60
-Story Recap
-Boxscore
 Completed Event: Women's Basketball versus North Dakota State on December 10, 2026 , Win , 70, to, 56
 Final
 Dec 10
@@ -51,15 +42,13 @@ vs Oklahoma State
 83
 Story Recap
 Boxscore
-Upcoming Event: Women's Basketball at #23 West Virginia on December 30, 2026 at 6 p.m. CT
-Live
+Completed Event: Women's Basketball at #23 West Virginia on December 30, 2026 , Loss , 68, to, 77
+Final
+Dec 30
 Women's Basketball
-64
+68
 at #23 West Virginia
-74
-Audio
-Video
-Stats
+77
 Upcoming Event: Women's Basketball at Cincinnati on January 2, 2027 at 5:30 p.m. CT
 Sat. 01/02/27
 -
@@ -93,6 +82,15 @@ Wed. 01/13/27
 6:30 p.m. CT
 Women's Basketball
 at Oklahoma State
+Audio
+Video
+Stats
+Upcoming Event: Women's Basketball at Utah on January 16, 2027 at 6 p.m. CT
+Sat. 01/16/27
+-
+6 p.m. CT
+Women's Basketball
+at Utah
 Audio
 Video
 Stats
