@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-30T13:05:30Z",
+ "generatedAt": "2026-12-31T01:55:48Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -24569,6 +24569,28 @@
    "nationalRank": null
   },
   {
+   "season": "2026-27",
+   "team": "Utah",
+   "seo": "utah",
+   "confW": 1,
+   "confL": 1,
+   "overallW": 10,
+   "overallL": 4,
+   "nationalRank": null,
+   "netRank": 44
+  },
+  {
+   "season": "2026-27",
+   "team": "Cincinnati",
+   "seo": "cincinnati",
+   "confW": 1,
+   "confL": 1,
+   "overallW": 10,
+   "overallL": 5,
+   "nationalRank": null,
+   "netRank": 92
+  },
+  {
    "season": "2025-26",
    "team": "Kansas",
    "seo": "kansas",
@@ -24666,44 +24688,11 @@
    "team": "UCF",
    "seo": "ucf",
    "confW": 0,
-   "confL": 1,
+   "confL": 2,
    "overallW": 11,
-   "overallL": 4,
+   "overallL": 5,
    "nationalRank": null,
    "netRank": 150
-  },
-  {
-   "season": "2026-27",
-   "team": "Utah",
-   "seo": "utah",
-   "confW": 0,
-   "confL": 1,
-   "overallW": 9,
-   "overallL": 4,
-   "nationalRank": null,
-   "netRank": 44
-  },
-  {
-   "season": "2026-27",
-   "team": "Cincinnati",
-   "seo": "cincinnati",
-   "confW": 0,
-   "confL": 1,
-   "overallW": 9,
-   "overallL": 5,
-   "nationalRank": null,
-   "netRank": 92
-  },
-  {
-   "season": "2026-27",
-   "team": "Houston",
-   "seo": "houston",
-   "confW": 0,
-   "confL": 1,
-   "overallW": 9,
-   "overallL": 5,
-   "nationalRank": null,
-   "netRank": 95
   },
   {
    "season": "2026-27",
@@ -24715,6 +24704,17 @@
    "overallL": 5,
    "nationalRank": null,
    "netRank": 69
+  },
+  {
+   "season": "2026-27",
+   "team": "Houston",
+   "seo": "houston",
+   "confW": 0,
+   "confL": 2,
+   "overallW": 9,
+   "overallL": 6,
+   "nationalRank": null,
+   "netRank": 95
   }
  ],
  "polls": [
@@ -27152,6 +27152,24 @@
     "rating": 1.4517
    },
    {
+    "team": "Utah",
+    "key": "utah",
+    "confW": 1,
+    "confL": 1,
+    "remaining": 15,
+    "pVsAverage": 0.5512,
+    "rating": 1.1745
+   },
+   {
+    "team": "Cincinnati",
+    "key": "cincinnati",
+    "confW": 1,
+    "confL": 1,
+    "remaining": 15,
+    "pVsAverage": 0.2855,
+    "rating": 0.6675
+   },
+   {
     "team": "Colorado",
     "key": "colorado",
     "confW": 0,
@@ -27182,35 +27200,17 @@
     "team": "UCF",
     "key": "ucf",
     "confW": 0,
-    "confL": 1,
-    "remaining": 16,
+    "confL": 2,
+    "remaining": 15,
     "pVsAverage": 0.1299,
     "rating": 0.2226
-   },
-   {
-    "team": "Utah",
-    "key": "utah",
-    "confW": 0,
-    "confL": 1,
-    "remaining": 16,
-    "pVsAverage": 0.5512,
-    "rating": 1.1745
-   },
-   {
-    "team": "Cincinnati",
-    "key": "cincinnati",
-    "confW": 0,
-    "confL": 1,
-    "remaining": 16,
-    "pVsAverage": 0.2855,
-    "rating": 0.6675
    },
    {
     "team": "Houston",
     "key": "houston",
     "confW": 0,
-    "confL": 1,
-    "remaining": 16,
+    "confL": 2,
+    "remaining": 15,
     "pVsAverage": 0.2741,
     "rating": 0.6418
    }
