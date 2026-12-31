@@ -128,10 +128,10 @@ days
 21
 hrs
 hours
-10
+2
 mins
 minutes
-38
+23
 secs
 seconds
 Add To Calendar

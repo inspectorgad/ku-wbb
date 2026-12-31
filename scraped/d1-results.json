@@ -43403,6 +43403,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6650365": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "North Texas",
+    "seo": "north-texas",
+    "score": 50,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "South Fla.",
+    "seo": "south-fla",
+    "score": 81,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6650397": {
    "date": "2026-11-15",
    "season": "2026",
