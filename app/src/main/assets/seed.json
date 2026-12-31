@@ -1,6 +1,6 @@
 {
  "formatVersion": 1,
- "generatedAt": "2026-12-31T02:19:22Z",
+ "generatedAt": "2026-12-31T08:32:24Z",
  "team": "Kansas Jayhawks Women's Basketball",
  "players": [
   {
@@ -24768,6 +24768,17 @@
  "standings": [
   {
    "season": "2026-27",
+   "team": "Arizona St.",
+   "seo": "arizona-st",
+   "confW": 2,
+   "confL": 0,
+   "overallW": 16,
+   "overallL": 0,
+   "nationalRank": 24,
+   "netRank": 32
+  },
+  {
+   "season": "2026-27",
    "team": "West Virginia",
    "seo": "west-virginia",
    "confW": 2,
@@ -24790,6 +24801,17 @@
   },
   {
    "season": "2026-27",
+   "team": "Kansas St.",
+   "seo": "kansas-st",
+   "confW": 2,
+   "confL": 0,
+   "overallW": 13,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 55
+  },
+  {
+   "season": "2026-27",
    "team": "Oklahoma St.",
    "seo": "oklahoma-st",
    "confW": 2,
@@ -24798,50 +24820,6 @@
    "overallL": 4,
    "nationalRank": null,
    "netRank": 27
-  },
-  {
-   "season": "2026-27",
-   "team": "Arizona St.",
-   "seo": "arizona-st",
-   "confW": 1,
-   "confL": 0,
-   "overallW": 15,
-   "overallL": 0,
-   "nationalRank": 24,
-   "netRank": 32
-  },
-  {
-   "season": "2026-27",
-   "team": "TCU",
-   "seo": "tcu",
-   "confW": 1,
-   "confL": 0,
-   "overallW": 14,
-   "overallL": 1,
-   "nationalRank": 10,
-   "netRank": 11
-  },
-  {
-   "season": "2026-27",
-   "team": "BYU",
-   "seo": "byu",
-   "confW": 1,
-   "confL": 0,
-   "overallW": 13,
-   "overallL": 2,
-   "nationalRank": null,
-   "netRank": 36
-  },
-  {
-   "season": "2026-27",
-   "team": "Kansas St.",
-   "seo": "kansas-st",
-   "confW": 1,
-   "confL": 0,
-   "overallW": 12,
-   "overallL": 3,
-   "nationalRank": null,
-   "netRank": 55
   },
   {
    "season": "2025-26",
@@ -24945,6 +24923,39 @@
   },
   {
    "season": "2026-27",
+   "team": "TCU",
+   "seo": "tcu",
+   "confW": 1,
+   "confL": 1,
+   "overallW": 14,
+   "overallL": 2,
+   "nationalRank": 10,
+   "netRank": 11
+  },
+  {
+   "season": "2026-27",
+   "team": "BYU",
+   "seo": "byu",
+   "confW": 1,
+   "confL": 1,
+   "overallW": 13,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 36
+  },
+  {
+   "season": "2026-27",
+   "team": "Iowa St.",
+   "seo": "iowa-st",
+   "confW": 1,
+   "confL": 1,
+   "overallW": 12,
+   "overallL": 3,
+   "nationalRank": null,
+   "netRank": 57
+  },
+  {
+   "season": "2026-27",
    "team": "Texas Tech",
    "seo": "texas-tech",
    "confW": 1,
@@ -25041,22 +25052,11 @@
    "team": "Colorado",
    "seo": "colorado",
    "confW": 0,
-   "confL": 1,
+   "confL": 2,
    "overallW": 12,
-   "overallL": 1,
+   "overallL": 2,
    "nationalRank": null,
    "netRank": 59
-  },
-  {
-   "season": "2026-27",
-   "team": "Iowa St.",
-   "seo": "iowa-st",
-   "confW": 0,
-   "confL": 1,
-   "overallW": 11,
-   "overallL": 3,
-   "nationalRank": null,
-   "netRank": 57
   },
   {
    "season": "2026-27",
@@ -27458,6 +27458,15 @@
   ],
   "others": [
    {
+    "team": "Arizona St.",
+    "key": "arizona st",
+    "confW": 2,
+    "confL": 0,
+    "remaining": 15,
+    "pVsAverage": 0.6553,
+    "rating": 1.372
+   },
+   {
     "team": "West Virginia",
     "key": "west virginia",
     "confW": 2,
@@ -27476,6 +27485,15 @@
     "rating": 1.4322
    },
    {
+    "team": "Kansas St.",
+    "key": "kansas st",
+    "confW": 2,
+    "confL": 0,
+    "remaining": 14,
+    "pVsAverage": 0.474,
+    "rating": 1.0348
+   },
+   {
     "team": "Oklahoma St.",
     "key": "oklahoma st",
     "confW": 2,
@@ -27485,20 +27503,11 @@
     "rating": 1.4517
    },
    {
-    "team": "Arizona St.",
-    "key": "arizona st",
-    "confW": 1,
-    "confL": 0,
-    "remaining": 16,
-    "pVsAverage": 0.6553,
-    "rating": 1.372
-   },
-   {
     "team": "TCU",
     "key": "tcu",
     "confW": 1,
-    "confL": 0,
-    "remaining": 16,
+    "confL": 1,
+    "remaining": 15,
     "pVsAverage": 0.8756,
     "rating": 1.963
    },
@@ -27506,19 +27515,19 @@
     "team": "BYU",
     "key": "byu",
     "confW": 1,
-    "confL": 0,
-    "remaining": 16,
+    "confL": 1,
+    "remaining": 15,
     "pVsAverage": 0.6146,
     "rating": 1.2926
    },
    {
-    "team": "Kansas St.",
-    "key": "kansas st",
+    "team": "Iowa St.",
+    "key": "iowa st",
     "confW": 1,
-    "confL": 0,
-    "remaining": 15,
-    "pVsAverage": 0.474,
-    "rating": 1.0348
+    "confL": 1,
+    "remaining": 14,
+    "pVsAverage": 0.4612,
+    "rating": 1.0115
    },
    {
     "team": "Texas Tech",
@@ -27551,19 +27560,10 @@
     "team": "Colorado",
     "key": "colorado",
     "confW": 0,
-    "confL": 1,
-    "remaining": 16,
+    "confL": 2,
+    "remaining": 15,
     "pVsAverage": 0.4487,
     "rating": 0.9888
-   },
-   {
-    "team": "Iowa St.",
-    "key": "iowa st",
-    "confW": 0,
-    "confL": 1,
-    "remaining": 15,
-    "pVsAverage": 0.4612,
-    "rating": 1.0115
    },
    {
     "team": "Arizona",
