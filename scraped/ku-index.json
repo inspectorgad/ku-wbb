@@ -9894,6 +9894,28 @@
    "conferenceGame": true,
    "bracket": false
   },
+  "6646792": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "BYU",
+    "seo": "byu",
+    "score": 58,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Kansas St.",
+    "seo": "kansas-st",
+    "score": 66,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "conferenceGame": true,
+   "bracket": false
+  },
   "6646810": {
    "date": "2026-12-13",
    "season": "2026",
@@ -11258,6 +11280,28 @@
    "conferenceGame": true,
    "bracket": false
   },
+  "6647790": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "Colorado",
+    "seo": "colorado",
+    "score": 54,
+    "winner": false,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "Arizona St.",
+    "seo": "arizona-st",
+    "score": 70,
+    "winner": true,
+    "rank": 24,
+    "inConference": true
+   },
+   "conferenceGame": true,
+   "bracket": false
+  },
   "6647847": {
    "date": "2026-11-03",
    "season": "2026",
@@ -12466,6 +12510,28 @@
     "inConference": false
    },
    "conferenceGame": false,
+   "bracket": false
+  },
+  "6648856": {
+   "date": "2026-12-30",
+   "season": "2026",
+   "home": {
+    "name": "Iowa St.",
+    "seo": "iowa-st",
+    "score": 84,
+    "winner": true,
+    "rank": null,
+    "inConference": true
+   },
+   "away": {
+    "name": "TCU",
+    "seo": "tcu",
+    "score": 75,
+    "winner": false,
+    "rank": 10,
+    "inConference": true
+   },
+   "conferenceGame": true,
    "bracket": false
   },
   "6649104": {
