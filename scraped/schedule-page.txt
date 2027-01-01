@@ -127,10 +127,10 @@ Cincinnati, Ohio
 1
 days
 days
-9
+5
 hrs
 hours
-34
+47
 mins
 minutes
 54
@@ -537,7 +537,8 @@ Game Center
 Watch
 Listen
 Live Stats
-History
+Preview
+Game Info
 vs
 Arizona
 
@@ -846,14 +847,14 @@ Thursday, December 03
 All Videos
 Related News
 All News
+Kansas Concludes Road Trip Saturday at Cincinnati
+Friday, January 01
 Jayhawks Unable to Maintain Early Lead, Fall at No. 23 West Virginia
 Wednesday, December 30
 Jayhawks Close out 2026 at No. 23 West Virginia
 Tuesday, December 29
 Kansas Falls to Oklahoma State in Big 12 Opener
 Sunday, December 20
-Kansas to Face Oklahoma State Sunday in Big 12 Opener
-Friday, December 18
 All News
 Footer
 Home of the Kansas Jayhawks | © 2027 Kansas Athletics, Inc.
