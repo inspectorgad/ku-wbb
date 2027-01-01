@@ -6752,6 +6752,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646029": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Princeton",
+    "seo": "princeton",
+    "score": 67,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Oregon St.",
+    "seo": "oregon-st",
+    "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646044": {
    "date": "2026-11-02",
    "season": "2026",
@@ -9078,6 +9100,28 @@
     "seo": "fairfield",
     "score": 96,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6646229": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Iona",
+    "seo": "iona",
+    "score": 73,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Siena",
+    "seo": "siena",
+    "score": 58,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -14232,6 +14276,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6646658": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Purdue",
+    "seo": "purdue",
+    "score": 53,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Michigan",
+    "seo": "michigan",
+    "score": 81,
+    "winner": true,
+    "rank": 2,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6646673": {
    "date": "2026-11-02",
    "season": "2026",
@@ -16029,6 +16095,28 @@
     "name": "Belmont",
     "seo": "belmont",
     "score": 76,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6646817": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Belmont",
+    "seo": "belmont",
+    "score": 44,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "UIC",
+    "seo": "ill-chicago",
+    "score": 55,
     "winner": true,
     "rank": null,
     "inConference": false
@@ -22328,6 +22416,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647380": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "William & Mary",
+    "seo": "william-mary",
+    "score": 61,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Campbell",
+    "seo": "campbell",
+    "score": 44,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647384": {
    "date": "2026-11-15",
    "season": "2026",
@@ -23753,6 +23863,28 @@
     "score": 77,
     "winner": true,
     "rank": 17,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6647530": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Canisius",
+    "seo": "canisius",
+    "score": 56,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Marist",
+    "seo": "marist",
+    "score": 54,
+    "winner": false,
+    "rank": null,
     "inConference": false
    },
    "conferenceGame": false,
@@ -29192,6 +29324,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6648053": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Drexel",
+    "seo": "drexel",
+    "score": 63,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Elon",
+    "seo": "elon",
+    "score": 51,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6648056": {
    "date": "2026-12-21",
    "season": "2026",
@@ -32074,6 +32228,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6648372": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Merrimack",
+    "seo": "merrimack",
+    "score": 57,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Manhattan",
+    "seo": "manhattan",
+    "score": 70,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6648384": {
    "date": "2026-11-03",
    "season": "2026",
@@ -34246,6 +34422,28 @@
     "seo": "rider",
     "score": 72,
     "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6648545": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Fairfield",
+    "seo": "fairfield",
+    "score": 84,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Rider",
+    "seo": "rider",
+    "score": 41,
+    "winner": false,
     "rank": null,
     "inConference": false
    },
@@ -41330,6 +41528,28 @@
     "seo": "marist",
     "score": 40,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6649601": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Niagara",
+    "seo": "niagara",
+    "score": 41,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Sacred Heart",
+    "seo": "sacred-heart",
+    "score": 57,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
@@ -55102,6 +55322,28 @@
     "seo": "simmons-ky",
     "score": 49,
     "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6660730": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Northeastern",
+    "seo": "northeastern",
+    "score": 49,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Hofstra",
+    "seo": "hofstra",
+    "score": 55,
+    "winner": true,
     "rank": null,
     "inConference": false
    },
