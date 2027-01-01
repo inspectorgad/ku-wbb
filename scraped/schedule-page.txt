@@ -127,13 +127,13 @@ Cincinnati, Ohio
 1
 days
 days
-2
+0
 hrs
 hours
-29
+37
 mins
 minutes
-6
+44
 secs
 seconds
 Add To Calendar
@@ -481,6 +481,7 @@ Photos
 Box Score (PDF)
 Explore Lawrence
 Game Info
+Skip Ad
 vs
 Oklahoma State
 

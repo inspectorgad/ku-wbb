@@ -21954,6 +21954,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6647345": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Michigan St.",
+    "seo": "michigan-st",
+    "score": 67,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Iowa",
+    "seo": "iowa",
+    "score": 75,
+    "winner": true,
+    "rank": 8,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6647346": {
    "date": "2026-11-18",
    "season": "2026",
@@ -36760,6 +36782,28 @@
    "conferenceGame": false,
    "bracket": false
   },
+  "6648762": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "Stony Brook",
+    "seo": "stony-brook",
+    "score": 50,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Towson",
+    "seo": "towson",
+    "score": 58,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
   "6648779": {
    "date": "2026-11-02",
    "season": "2026",
@@ -49579,6 +49623,28 @@
     "name": "Lander",
     "seo": "lander",
     "score": 38,
+    "winner": false,
+    "rank": null,
+    "inConference": false
+   },
+   "conferenceGame": false,
+   "bracket": false
+  },
+  "6651257": {
+   "date": "2027-01-01",
+   "season": "2026",
+   "home": {
+    "name": "N.C. A&T",
+    "seo": "nc-at",
+    "score": 51,
+    "winner": true,
+    "rank": null,
+    "inConference": false
+   },
+   "away": {
+    "name": "Hampton",
+    "seo": "hampton",
+    "score": 39,
     "winner": false,
     "rank": null,
     "inConference": false
