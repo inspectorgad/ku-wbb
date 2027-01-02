@@ -227,7 +227,8 @@
   "2026-12-29": true,
   "2026-12-30": true,
   "2026-12-31": true,
-  "2027-01-01": true
+  "2027-01-01": true,
+  "2027-01-02": true
  },
  "games": {
   "6515413": {
@@ -586,6 +587,13 @@
    "home": "West Virginia",
    "away": "Kansas",
    "boxscored": true
+  },
+  "6647861": {
+   "date": "2027-01-02",
+   "final": false,
+   "home": "Cincinnati",
+   "away": "Kansas",
+   "boxscored": false
   }
  },
  "big12Games": {
